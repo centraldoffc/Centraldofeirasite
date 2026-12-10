@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Gerenciar Scores | Central do FFC</title>
+<link rel="icon" href="/assets/central-logo.svg">
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+:root{--bg:#eef1ef;--card:#fff;--line:#e3e8e5;--acc:#1d754c;--g:#103f2a;--ink:#17221b;--dim:#69766e;--red:#bc4545;--amber:#c98a12;--amberbg:#fff7e3;--font:'Plus Jakarta Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--font);min-height:100dvh}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}
+h1,h2,h3,p{margin-top:0}h1,h2,h3{letter-spacing:-.03em;font-weight:700}
+[hidden]{display:none!important}
+a{color:var(--acc)}a.btn{text-decoration:none;display:inline-block}
+img.ffc-logo{height:36px;width:auto;filter:brightness(0) saturate(100%) invert(19%) sepia(20%) saturate(1350%) hue-rotate(105deg) brightness(91%) contrast(94%)}
+
+/* login */
+#login{min-height:100dvh;display:grid;place-items:center;padding:20px}
+.lbox{background:var(--card);border-radius:24px;padding:28px;width:min(100%,400px);display:grid;gap:12px}
+.lbox h2{margin:6px 0 0;font-size:22px}.lbox p{color:var(--dim);margin:0}
+.err{color:var(--red);font-size:13px;min-height:18px}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(238,241,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top h1{font-size:19px;margin:0;flex:1;min-width:120px}
+.wrap{max-width:980px;margin:0 auto;padding:16px 16px 90px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.tab{border:0;background:var(--card);border-radius:16px;padding:14px 8px;font-weight:700;font-size:15px;border:2px solid transparent;display:grid;gap:2px;justify-items:center}
+.tab small{font-weight:500;color:var(--dim);font-size:12px}
+.tab[aria-pressed=true]{border-color:var(--acc);background:#f2faf5;color:var(--g)}
+
+/* peças */
+.btn{border:0;border-radius:12px;padding:10px 16px;font-weight:600;background:var(--acc);color:#fff;white-space:nowrap}
+.btn.o{background:#fff;color:var(--ink);border:1px solid #cfd8d2}
+.btn.r{background:#fff;color:var(--red);border:1px solid #e6c4c4}
+.btn.s{padding:7px 12px;font-size:13px;border-radius:10px}
+.card{background:var(--card);border-radius:18px;padding:16px;margin-bottom:12px}
+.card.flush{padding:0;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;flex-wrap:wrap}
+.bar h2{margin:0;font-size:18px}
+.note{color:var(--dim);font-size:13px;margin:0 0 12px}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11px;font-weight:700;background:var(--amberbg);color:var(--amber);margin-left:6px;vertical-align:middle}
+.tag.h{background:#fdeaea;color:var(--red)}.tag.n{background:#e6f5ec;color:var(--acc)}
+label{display:block;font-size:12px;color:var(--dim);margin:0 0 4px;font-weight:600}
+input[type=text],input[type=date],input[type=time],input[type=number],input[type=email],input[type=password],input[type=search],select,textarea,input:not([type]){width:100%;background:#fff;border:1px solid #d5ddd8;border-radius:11px;padding:10px 12px;min-width:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:0;border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.f.ch input,.f.ch select{border-color:var(--amber);background:var(--amberbg)}
+.rb{font-weight:500;font-size:11px;margin-left:6px;color:var(--amber)}
+.undo{background:none;border:0;color:var(--amber);font-size:11px;padding:2px 0;text-decoration:underline}
+
+/* lista de jogos */
+.jg{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);width:100%;text-align:left;background:none;border-left:0;border-right:0;border-top:0}
+.jg:last-child{border-bottom:0}.jg:hover{background:#f6faf7}
+.jg small{color:var(--dim);display:block}
+.jg .pl{font-weight:800;font-size:18px;text-align:center;min-width:60px}
+.jg .nm{font-weight:600;min-width:0}
+.jg .go{color:var(--acc);font-weight:600;font-size:13px}
+
+/* placar do editor */
+.placar{display:grid;grid-template-columns:minmax(0,1fr) 64px 24px 64px minmax(0,1fr);gap:8px;align-items:end;margin-bottom:14px}
+.placar .x{text-align:center;padding-bottom:10px;font-weight:700;color:var(--dim)}
+.placar input[type=number]{text-align:center;font-size:20px;font-weight:700;padding:8px 4px}
+@media(max-width:600px){.placar{grid-template-columns:1fr 56px 16px 56px 1fr}}
+.line{display:grid;gap:6px;align-items:center;margin-bottom:8px}
+.l-gol{grid-template-columns:62px 50px minmax(0,1.3fr) minmax(0,1.3fr) auto auto 36px}
+.l-inc{grid-template-columns:62px 50px 1fr 1fr minmax(0,1fr) minmax(0,1fr) 36px}
+.l-st{grid-template-columns:minmax(0,1.6fr) 80px 80px 36px}
+.line .chk{display:flex;gap:5px;align-items:center;margin:0;font-size:12px;white-space:nowrap}
+.line .chk input{width:auto}
+@media(max-width:760px){.l-gol,.l-inc{grid-template-columns:1fr 1fr}.l-gol>*:nth-child(3),.l-gol>*:nth-child(4),.l-inc>*:nth-child(5),.l-inc>*:nth-child(6){grid-column:1/-1}}
+details.card>summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:'+';font-size:20px;color:var(--dim)}
+details.card[open]>summary::after{content:'–'}
+details.card[open]>summary{margin-bottom:12px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid var(--line);padding:10px 16px;z-index:30}
+.sticky>div{max-width:980px;margin:0 auto;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+
+/* elenco */
+.pj{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+.pj:last-child{border-bottom:0}
+.pj .th{width:44px;height:54px;border-radius:10px;background:#e3ebe6 center/cover}
+.pj small{color:var(--dim)}
+.res{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.res:last-child{border-bottom:0}.res small{color:var(--dim)}
+.sw{display:flex;gap:10px;align-items:center;margin-top:14px;font-size:14px;color:var(--ink);font-weight:500}
+.sw input{width:20px;height:20px}
+.empty{text-align:center;color:var(--dim);padding:26px 10px}
+
+/* tabela */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:center}
+th:first-child,td:first-child{text-align:left;padding-left:12px}
+td input{width:60px;text-align:center;padding:7px 4px}
+td input.ch{border-color:var(--amber);background:var(--amberbg)}
+th{font-size:11px;color:var(--dim);text-transform:uppercase}
+
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:var(--g);color:#fff;padding:11px 18px;border-radius:12px;z-index:90;max-width:90vw;text-align:center}
+</style>
+</head>
+<body>
+
+<div id="login" hidden>
+  <form class="lbox" id="lform">
+    <img class="ffc-logo" src="/assets/central-logo.svg" alt="Central do FFC">
+    <h2>Gerenciar Scores</h2>
+    <p>Entre com a conta do painel.</p>
+    <div><label for="em">E-mail</label><input type="email" id="em" autocomplete="username" required></div>
+    <div><label for="pw">Senha</label><input type="password" id="pw" autocomplete="current-password" required></div>
+    <div class="err" id="lerr" role="alert"></div>
+    <button class="btn" type="submit">Entrar</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top"><div class="top-in">
+    <img class="ffc-logo" src="/assets/central-logo.svg" alt="Central do FFC">
+    <h1>Scores</h1>
+    <select id="ano" aria-label="Temporada" style="width:auto"></select>
+    <a class="btn o s" href="/scores" target="_blank" rel="noopener">Ver no site</a>
+    <button class="btn o s" id="sair">Sair</button>
+  </div></header>
+  <main class="wrap">
+    <div class="tabs" id="tabs"></div>
+    <div id="main"><p class="note">Carregando…</p></div>
+  </main>
+</div>
+
+<script src="/config.js"></script>
+<script src="/assets/supabase.min.js"></script>
+<script>
+(() => {
+  const sb = supabase.createClient(FFC_SUPABASE_URL, FFC_SUPABASE_KEY);
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const toast = (m) => { const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 2800); };
+  const J = (x) => JSON.stringify(x ?? null);
+  const clone = (x) => JSON.parse(JSON.stringify(x ?? null));
+  const igual = (a, b) => J(a === '' ? null : a) === J(b === '' ? null : b);
+  const fmtData = (d) => (d ? String(d).split('-').reverse().join('/') : 'sem data');
+  const chave = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const numOuNull = (v) => (v === '' || v == null ? null : Number(v));
+
+  const ANO_ATUAL = new Date().getFullYear();
+  const ANOS = []; for (let a = Math.max(ANO_ATUAL + 1, 2027); a >= 2026; a--) ANOS.push(a);
+  const POSICOES = ['Goleiro', 'Lateral', 'Zagueiro', 'Meia', 'Atacante'];
+  const TIPOS = { yellow: 'Amarelo', 'second-yellow': '2º amarelo', red: 'Vermelho', goal: 'Gol do adversário', sub: 'Substituição', 'pen-miss': 'Pênalti perdido', var: 'Gol anulado (VAR)' };
+  const STATUS = { encerrado: 'Encerrado', agendado: 'Agendado', ao_vivo: 'Ao vivo', adiado: 'Adiado', cancelado: 'Cancelado' };
+  const ESTAT = ['Posse de bola', 'Total de finalizações', 'Finalizações no alvo', 'Finalizações para fora', 'Escanteios', 'Defesas do goleiro', 'Passes', 'Passes certos', 'Desarmes', 'Faltas cometidas', 'Impedimentos'];
+  const BASICOS = [['data', 'Data', 'date'], ['hora', 'Hora', 'time'], ['status', 'Situação', 'status']];
+  const EXTRAS = [['competicao', 'Competição', 'text'], ['fase', 'Fase / rodada', 'text'], ['estadio', 'Estádio', 'text'], ['arbitro', 'Árbitro', 'text'], ['transmissao', 'Transmissão', 'text']];
+  const CAMPOS = ['data', 'hora', 'casa', 'fora', 'golsCasa', 'golsFora', 'status', ...EXTRAS.map((x) => x[0])];
+
+  let ano = Math.min(Math.max(ANO_ATUAL, 2026), ANOS[0]);
+  let aba = 'jogos';
+  let base = { jogos: [], tabela: null }, baseErr = false, ajustes = [], jogadores = [];
+  let ed = null;      // jogo aberto: { key, robo, novo, atual }
+  let pl = null;      // jogador aberto no formulário
+  let robo = null;    // elenco do robô: null | 'carregando' | { erro } | { jogadores }
+  let busca = null;   // busca no Transfermarkt: null | 'carregando' | { erro } | { itens }
+
+  /* ---------- entrar ---------- */
+  $('lform').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const { error } = await sb.auth.signInWithPassword({ email: $('em').value, password: $('pw').value });
+    $('lerr').textContent = error ? 'E-mail ou senha incorretos.' : '';
+  });
+  sb.auth.onAuthStateChange((_, s) => {
+    $('login').hidden = !!s; $('app').hidden = !s;
+    if (s) { carregar(); setTimeout(async () => { const { data, error } = await sb.rpc('is_admin'); if (!error && data === false) { await sb.auth.signOut(); $('lerr').textContent = 'Esta conta não tem permissão de administrador.'; } }, 0); }
+  });
+  sb.auth.getSession().then(({ data }) => { if (!data.session) $('login').hidden = false; });
+  $('sair').addEventListener('click', () => sb.auth.signOut());
+  $('ano').innerHTML = ANOS.map((a) => `<option ${a === ano ? 'selected' : ''}>${a}</option>`).join('');
+  $('ano').addEventListener('change', (e) => { ano = Number(e.target.value); ed = null; carregar(); });
+
+  /* ---------- dados ---------- */
+  async function carregar() {
+    $('main').innerHTML = '<p class="note">Carregando…</p>';
+    const [b, a, j] = await Promise.all([
+      fetch(`/api/score-base?ano=${ano}`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      sb.from('score_ajustes').select('*').eq('temporada', ano),
+      sb.from('jogadores').select('*').order('ordem', { ascending: true }),
+    ]);
+    baseErr = !b; base = b || { jogos: [], tabela: null };
+    if (a.error || j.error) { $('main').innerHTML = '<p class="card">Não foi possível ler o banco (score_ajustes e jogadores). Confira se esta conta é de administrador.</p>'; return; }
+    ajustes = a.data || [];
+    jogadores = (j.data || []).sort((x, y) => (x.ordem - y.ordem) || ((x.numero ?? 999) - (y.numero ?? 999)));
+    desenhar();
+  }
+  const ajusteDe = (tipo, chv) => ajustes.find((x) => x.tipo === tipo && x.chave === chv);
+  function jogos() {
+    const r = (base.jogos || []).map((x) => { const a = ajusteDe('jogo', x.key); return { key: x.key, robo: x, aj: a, j: { ...x, ...(a?.dados || {}) } }; });
+    const chaves = new Set(r.map((x) => x.key));
+    const novos = ajustes.filter((a) => a.tipo === 'jogo' && !chaves.has(a.chave)).map((a) => ({ key: a.chave, robo: null, aj: a, j: { key: a.chave, ...a.dados } }));
+    return [...r, ...novos].sort((x, y) => `${y.j.data}${y.j.hora || ''}`.localeCompare(`${x.j.data}${x.j.hora || ''}`));
+  }
+
+  /* ---------- tela ---------- */
+  function desenhar() {
+    const nj = jogos().filter((x) => !x.aj?.oculto).length, ne = jogadores.filter((p) => p.ativo).length;
+    $('tabs').innerHTML = [['jogos', 'Jogos', `${nj} em ${ano}`], ['elenco', 'Elenco', `${ne} ${ne === 1 ? 'jogador' : 'jogadores'}`], ['tabela', 'Tabela', 'Classificação']]
+      .map(([k, n, s]) => `<button class="tab" data-act="aba" data-k="${k}" aria-pressed="${aba === k}">${n}<small>${s}</small></button>`).join('');
+    $('main').innerHTML = aba === 'jogos' ? (ed ? editorJogo() : listaJogos()) : aba === 'elenco' ? (pl ? formJogador() : listaElenco()) : tabela();
+  }
+
+  /* ===== JOGOS ===== */
+  function listaJogos() {
+    const l = jogos();
+    return `${baseErr ? '<p class="note">Não deu para ler os robôs agora; aparecem só os jogos cadastrados à mão.</p>' : ''}
+      <div class="bar"><h2>Jogos de ${ano}</h2><button class="btn" data-act="novoJogo">+ Novo jogo</button></div>
+      <p class="note">Toque em um jogo para corrigir placar, gols, cartões e mais. O site mostra a sua correção por cima do que o robô trouxe.</p>
+      <div class="card flush">${l.map(({ key, robo: r, aj, j }) => `<button class="jg" data-act="editar" data-key="${esc(key)}">
+        <div><b>${fmtData(j.data)}</b><small>${esc(j.hora || 'A definir')}</small></div>
+        <div class="nm">${esc(j.casa)} x ${esc(j.fora)}${aj?.oculto ? '<span class="tag h">escondido</span>' : aj ? '<span class="tag">corrigido</span>' : ''}${!r ? '<span class="tag n">à mão</span>' : ''}<small>${esc([j.competicao, j.fase].filter(Boolean).join(' · '))}</small></div>
+        <div><div class="pl">${j.golsCasa ?? '–'} x ${j.golsFora ?? '–'}</div></div></button>`).join('') || '<p class="empty">Nenhum jogo neste ano.</p>'}</div>`;
+  }
+
+  function novoJogo() {
+    ed = { key: `manual-${Date.now().toString(36)}`, robo: null, novo: true, atual: { data: `${ano}-01-01`, hora: '', casa: 'Feira FC', fora: '', golsCasa: null, golsFora: null, status: 'agendado', competicao: '', fase: '', estadio: '', arbitro: '', transmissao: '', gols: [], lances: [], escalacoes: null, estatisticas: [] } };
+    desenhar(); window.scrollTo(0, 0);
+  }
+  async function editar(key) {
+    const x = jogos().find((g) => g.key === key);
+    if (!x) return;
+    let r = x.robo ? { ...x.robo } : null;
+    if (r?.id365 && ano >= 2027) {
+      const d = await fetch(`/api/jogo?id=${r.id365}`).then((q) => (q.ok ? q.json() : null)).catch(() => null);
+      if (d) Object.assign(r, { arbitro: d.arbitro, transmissao: d.transmissao, estatisticas: d.estatisticas });
+    }
+    const vazio = { gols: [], lances: [], escalacoes: null, estatisticas: [], arbitro: null, transmissao: null, status: ano === 2026 ? 'encerrado' : undefined };
+    r = r ? { ...vazio, ...r } : null;
+    ed = { key, robo: r, novo: !x.robo, atual: clone({ ...(r || {}), ...(x.aj?.dados || {}) }) };
+    if (!ed.atual.status) ed.atual.status = ed.atual.golsCasa != null ? 'encerrado' : 'agendado';
+    desenhar(); window.scrollTo(0, 0);
+  }
+  const rv = (k) => (ed.robo ? ed.robo[k] : undefined);
+  const mudou = (k) => !!ed.robo && !igual(ed.atual[k], rv(k));
+  const mostraRobo = (v) => (v == null || v === '' ? 'vazio' : Array.isArray(v) ? `${v.length} item(ns)` : typeof v === 'object' ? 'preenchido' : String(v));
+
+  function campo([k, n, t]) {
+    const v = ed.atual[k] ?? '';
+    const input = t === 'status'
+      ? `<select data-f="${k}">${Object.entries(STATUS).map(([s, l]) => `<option value="${s}" ${v === s ? 'selected' : ''}>${l}</option>`).join('')}</select>`
+      : `<input type="${t}" value="${esc(v)}" data-f="${k}" data-type="${t}">`;
+    return `<div class="f ${mudou(k) ? 'ch' : ''}" data-fk="${k}"><label>${n}${mudou(k) ? `<span class="rb">robô: ${esc(mostraRobo(rv(k)))}</span>` : ''}</label>${input}${mudou(k) ? `<button class="undo" data-act="voltar" data-k="${k}">voltar ao do robô</button>` : ''}</div>`;
+  }
+  const num = (k, i, c, v, ph, max) => `<input type="number" min="0" max="${max}" placeholder="${ph}" value="${esc(v ?? '')}" data-l="${k}" data-i="${i}" data-c="${c}" data-t="n">`;
+  const txt = (k, i, c, v, ph, list) => `<input placeholder="${ph}" ${list ? `list="${list}"` : ''} value="${esc(v ?? '')}" data-l="${k}" data-i="${i}" data-c="${c}">`;
+  const chk = (k, i, c, v, n) => `<label class="chk"><input type="checkbox" ${v ? 'checked' : ''} data-l="${k}" data-i="${i}" data-c="${c}" data-t="b">${n}</label>`;
+  const rm = (k, i) => `<button class="btn r s" data-act="tira" data-k="${k}" data-i="${i}" aria-label="Remover">✕</button>`;
+
+  function editorJogo() {
+    const a = ed.atual;
+    const lado = (v, nome) => `<option value="${v}">${esc(nome)}</option>`;
+    const golLinha = (g, i) => `<div class="line l-gol">${num('gols', i, 'minute', g.minute, 'Min', 130)}${num('gols', i, 'plus', g.plus, '+', 20)}${txt('gols', i, 'scorer', g.scorer, 'Quem fez', 'nomes')}${txt('gols', i, 'assist', g.assist, 'Assistência', 'nomes')}${chk('gols', i, 'penalty', g.penalty, 'Pênalti')}${chk('gols', i, 'own', g.own, 'Contra')}${rm('gols', i)}</div>`;
+    const incLinha = (l, i) => `<div class="line l-inc">${num('lances', i, 'min', l.min, 'Min', 130)}${num('lances', i, 'plus', l.plus, '+', 20)}
+      <select data-l="lances" data-i="${i}" data-c="side"><option value="home" ${l.side === 'home' ? 'selected' : ''}>${esc(a.casa || 'Mandante')}</option><option value="away" ${l.side === 'away' ? 'selected' : ''}>${esc(a.fora || 'Visitante')}</option></select>
+      <select data-l="lances" data-i="${i}" data-c="type" data-redraw="1">${Object.entries(TIPOS).map(([k, n]) => `<option value="${k}" ${l.type === k ? 'selected' : ''}>${n}</option>`).join('')}</select>
+      ${txt('lances', i, 'player', l.player, l.type === 'sub' ? 'Entrou' : 'Jogador')}${l.type === 'sub' ? txt('lances', i, 'other', l.other, 'Saiu') : txt('lances', i, 'note', l.note, 'Obs.')}${rm('lances', i)}</div>`;
+    const stLinha = (s, i) => `<div class="line l-st"><input list="estat" placeholder="Estatística" value="${esc(s[0])}" data-st="${i}" data-c="0"><input type="number" min="0" value="${esc(s[1])}" data-st="${i}" data-c="1"><input type="number" min="0" value="${esc(s[2])}" data-st="${i}" data-c="2">${rm('estatisticas', i)}</div>`;
+    const esc1 = (ld) => {
+      const e = a.escalacoes?.[ld] || { formation: '', coach: '', xi: [], bench: [] };
+      const t = (l) => (l || []).map(([n, p]) => `${n || ''} ${p}`.trim()).join('\n');
+      return `<div><b>${esc(ld === 'home' ? a.casa || 'Mandante' : a.fora || 'Visitante')}</b>
+        <div class="grid" style="margin:8px 0"><div><label>Formação</label><input value="${esc(e.formation)}" placeholder="4-3-3" data-e="${ld}" data-c="formation"></div><div><label>Técnico</label><input value="${esc(e.coach)}" data-e="${ld}" data-c="coach"></div></div>
+        <label>Titulares (um por linha: número e nome)</label><textarea rows="11" data-e="${ld}" data-c="xi">${esc(t(e.xi))}</textarea>
+        <label style="margin-top:8px">Reservas</label><textarea rows="6" data-e="${ld}" data-c="bench">${esc(t(e.bench))}</textarea></div>`;
+    };
+    const salvo = !ed.novo && ajusteDe('jogo', ed.key);
+    return `<div class="bar"><button class="btn o s" data-act="fechar">‹ Voltar aos jogos</button>${ed.robo ? '<span class="note" style="margin:0">Em amarelo: o que você mudou em relação ao robô.</span>' : '<span class="note" style="margin:0">Jogo cadastrado à mão.</span>'}</div>
+      <datalist id="nomes">${jogadores.map((p) => `<option value="${esc(p.apelido || p.nome)}">`).join('')}</datalist><datalist id="estat">${ESTAT.map((s) => `<option value="${s}">`).join('')}</datalist>
+
+      <div class="card"><div class="placar">
+        <div class="f ${mudou('casa') ? 'ch' : ''}" data-fk="casa"><label>Mandante</label><input data-f="casa" data-type="text" value="${esc(a.casa ?? '')}"></div>
+        <div class="f ${mudou('golsCasa') ? 'ch' : ''}" data-fk="golsCasa"><label>Gols</label><input type="number" min="0" max="99" data-f="golsCasa" data-type="number" value="${esc(a.golsCasa ?? '')}"></div>
+        <div class="x">x</div>
+        <div class="f ${mudou('golsFora') ? 'ch' : ''}" data-fk="golsFora"><label>Gols</label><input type="number" min="0" max="99" data-f="golsFora" data-type="number" value="${esc(a.golsFora ?? '')}"></div>
+        <div class="f ${mudou('fora') ? 'ch' : ''}" data-fk="fora"><label>Visitante</label><input data-f="fora" data-type="text" value="${esc(a.fora ?? '')}"></div>
+      </div><div class="grid">${BASICOS.map(campo).join('')}</div></div>
+
+      <div class="card"><div class="bar" style="margin-bottom:6px"><h2>Gols do Feira ${mudou('gols') ? '<span class="tag">corrigido</span>' : ''}</h2><button class="btn o s" data-act="poe" data-k="gols">+ Gol</button></div>
+        <p class="note">Alimentam a artilharia e a ficha de cada atleta. Escolha o nome na lista (igual ao do elenco).</p>
+        ${(a.gols || []).map(golLinha).join('') || '<p class="note">Nenhum gol cadastrado.</p>'}</div>
+
+      <details class="card"><summary>Cartões, substituições e outros lances ${mudou('lances') ? '<span class="tag">corrigido</span>' : ''}</summary>
+        ${(a.lances || []).map(incLinha).join('')}<button class="btn o s" data-act="poe" data-k="lances">+ Lance</button></details>
+
+      <details class="card"><summary>Mais informações do jogo</summary><div class="grid">${EXTRAS.map(campo).join('')}</div></details>
+
+      <details class="card"><summary>Estatísticas ${mudou('estatisticas') ? '<span class="tag">corrigido</span>' : ''}</summary>
+        <p class="note">Nome, mandante e visitante. Posse de bola em %.</p>${(a.estatisticas || []).map(stLinha).join('')}<button class="btn o s" data-act="poe" data-k="estatisticas">+ Estatística</button></details>
+
+      <details class="card"><summary>Escalações ${mudou('escalacoes') ? '<span class="tag">corrigido</span>' : ''}</summary><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${esc1('home')}${esc1('away')}</div></details>
+
+      <div class="card"><div class="bar" style="margin:0"><b>Outras ações</b><span style="display:flex;gap:8px;flex-wrap:wrap">
+        ${salvo ? '<button class="btn o s" data-act="tudoRobo">Voltar tudo ao do robô</button>' : ''}
+        ${ed.robo ? `<button class="btn o s" data-act="esconder">${salvo?.oculto ? 'Mostrar no site' : 'Esconder do site'}</button>` : (!ed.novo ? '<button class="btn r s" data-act="apagarJogo">Excluir jogo</button>' : '')}</span></div></div>
+      <div class="sticky"><div><button class="btn o" data-act="fechar">Cancelar</button><button class="btn" data-act="salvarJogo">Salvar</button></div></div>`;
+  }
+
+  function diferenca() {
+    const a = ed.atual, out = {};
+    const limpa = (k, v) => {
+      if (k === 'gols') return (v || []).filter((g) => g.scorer && g.minute != null);
+      if (k === 'lances') return (v || []).filter((l) => l.player && l.min != null);
+      if (k === 'estatisticas') return (v || []).filter((s) => s[0]);
+      return v === '' ? null : v;
+    };
+    for (const k of [...CAMPOS, 'gols', 'lances', 'escalacoes', 'estatisticas']) {
+      const v = limpa(k, a[k]);
+      if (!ed.robo) { if (v != null && !(Array.isArray(v) && !v.length)) out[k] = v; continue; }
+      if (!igual(v, limpa(k, rv(k)))) out[k] = v;
+    }
+    return out;
+  }
+  async function salvarJogo() {
+    const dados = diferenca();
+    if (!ed.robo && (!dados.data || !dados.casa || !dados.fora)) return toast('Preencha data, mandante e visitante');
+    const old = ajusteDe('jogo', ed.key);
+    let r;
+    if (ed.robo && !Object.keys(dados).length && !old?.oculto) r = old ? await sb.from('score_ajustes').delete().eq('tipo', 'jogo').eq('temporada', ano).eq('chave', ed.key) : { error: null };
+    else r = await sb.from('score_ajustes').upsert({ tipo: 'jogo', temporada: Number(String(dados.data || ed.robo?.data || ano).slice(0, 4)) || ano, chave: ed.key, dados, oculto: !!old?.oculto }, { onConflict: 'tipo,temporada,chave' });
+    if (r.error) return toast('Erro ao salvar: ' + (r.error.message || ''));
+    toast(Object.keys(dados).length ? 'Salvo. O site já mostra.' : 'Sem diferença do robô: voltou ao original.');
+    ed = null; carregar();
+  }
+  async function tudoRobo() {
+    if (!confirm('Apagar todas as correções deste jogo? Ele volta a mostrar só o que o robô trouxe.')) return;
+    const { error } = await sb.from('score_ajustes').delete().eq('tipo', 'jogo').eq('temporada', ano).eq('chave', ed.key);
+    if (error) return toast('Erro ao apagar');
+    toast('Voltou ao do robô'); ed = null; carregar();
+  }
+  async function esconder() {
+    const old = ajusteDe('jogo', ed.key), oculto = !old?.oculto;
+    const r = !oculto && old && !Object.keys(old.dados || {}).length
+      ? await sb.from('score_ajustes').delete().eq('tipo', 'jogo').eq('temporada', ano).eq('chave', ed.key)
+      : await sb.from('score_ajustes').upsert({ tipo: 'jogo', temporada: ano, chave: ed.key, dados: old?.dados || {}, oculto }, { onConflict: 'tipo,temporada,chave' });
+    if (r.error) return toast('Erro ao salvar');
+    toast(oculto ? 'Jogo escondido do site' : 'Jogo de volta no site'); ed = null; carregar();
+  }
+  async function apagarJogo() {
+    if (!confirm('Excluir este jogo cadastrado à mão?')) return;
+    const { error } = await sb.from('score_ajustes').delete().eq('tipo', 'jogo').eq('temporada', ano).eq('chave', ed.key);
+    error ? toast('Erro ao excluir') : (toast('Jogo excluído'), ed = null, carregar());
+  }
+
+  /* ===== ELENCO ===== */
+  function listaElenco() {
+    return `<div class="bar"><h2>Elenco</h2><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn o" data-act="roboAbre">Puxar do ogol e Transfermarkt</button><button class="btn" data-act="jogador" data-id="">+ Adicionar jogador</button></span></div>
+      ${roboLista()}
+      <p class="note">O nome que aparece no site (apelido, ou o nome se não tiver) precisa ser igual ao das súmulas, como "Thiago Galhardo", para somar jogos e gols na ficha.</p>
+      <div class="card flush">${jogadores.map((p) => `<div class="pj"><div class="th" style="${p.foto ? `background-image:url('${esc(p.foto)}')` : ''}"></div>
+        <div><b>${p.numero ?? '–'} · ${esc(p.apelido || p.nome)}</b>${p.ativo ? '' : '<span class="tag h">fora do elenco</span>'}<br><small>${esc(p.posicao || 'sem posição')}${p.apelido ? ` · ${esc(p.nome)}` : ''}</small></div>
+        <button class="btn o s" data-act="jogador" data-id="${esc(p.id)}">Editar</button></div>`).join('') || '<p class="empty">Nenhum jogador cadastrado. Use "Adicionar jogador" ou puxe o elenco do ogol.</p>'}</div>`;
+  }
+
+  /* robô do elenco (ogol + Transfermarkt): nada entra sozinho */
+  const CAMPOS_ROBO = [['nome', 'nome completo'], ['numero', 'número'], ['posicao', 'posição'], ['nascimento', 'nascimento']];
+  const cadastrado = (r) => jogadores.find((p) => (r.nascimento && p.nascimento === r.nascimento) || [p.apelido, p.nome].some((n) => n && [r.apelido, r.nome].some((m) => m && chave(n) === chave(m))));
+  const falta = (p, r) => CAMPOS_ROBO.filter(([k]) => (p[k] == null || p[k] === '') && r[k] != null && !(k === 'nome' && p.nome)).map(([, n]) => n);
+  function roboLista() {
+    if (!robo) return '';
+    if (robo === 'carregando') return '<p class="card note">Buscando o elenco no ogol e no Transfermarkt… leva alguns segundos.</p>';
+    if (robo.erro) return `<p class="card note">${esc(robo.erro)}</p>`;
+    const l = robo.jogadores.map((r, i) => ({ r, i, p: cadastrado(r) })), novos = l.filter((x) => !x.p);
+    const fontes = [robo.fontes?.ogol ? 'ogol' : '', robo.fontes?.transfermarkt ? 'Transfermarkt' : ''].filter(Boolean).join(' + ');
+    return `<div class="card flush"><div class="bar" style="padding:14px 16px;margin:0;border-bottom:1px solid var(--line)"><b>${robo.jogadores.length} jogadores (${esc(fontes)}) · ${novos.length} ${novos.length === 1 ? 'novo' : 'novos'}</b>
+      <span style="display:flex;gap:8px">${novos.length ? `<button class="btn s" data-act="roboTodos">Adicionar ${novos.length === 1 ? 'o novo' : 'os ' + novos.length + ' novos'}</button>` : ''}<button class="btn o s" data-act="roboAbre">Fechar</button></span></div>
+      ${robo.erros ? `<p class="note" style="padding:10px 16px 0;color:var(--red)">Não respondeu agora: ${esc(Object.keys(robo.erros).join(' e '))}. A lista pode estar incompleta.</p>` : ''}
+      ${l.map(({ r, i, p }) => { const f = p ? falta(p, r) : [];
+        const acao = !p ? `<button class="btn s" data-act="roboAdd" data-i="${i}">Adicionar</button>` : f.length ? `<button class="btn o s" data-act="roboCompleta" data-i="${i}" title="Preenche só o que está vazio: ${esc(f.join(', '))}">Completar</button>` : '<small>já cadastrado</small>';
+        return `<div class="pj" style="grid-template-columns:minmax(0,1fr) auto"><div><b>${r.numero ?? '–'} · ${esc(r.apelido)}</b>${p ? '' : '<span class="tag n">novo</span>'}<br><small>${esc(r.posicao || 'sem posição')}${r.nome ? ` · ${esc(r.nome)}` : ''}${r.nascimento ? ` · ${fmtData(r.nascimento)}` : ''} · ${esc(r.fontes.join(' + '))}</small></div>${acao}</div>`; }).join('')}</div>`;
+  }
+  const linhaRobo = (r) => ({ nome: r.nome || r.apelido, apelido: r.nome && r.nome !== r.apelido ? r.apelido : null, numero: r.numero ?? null, posicao: r.posicao || null, nascimento: r.nascimento || null, ativo: true, ordem: 0 });
+  async function roboAbre() {
+    if (robo && robo !== 'carregando') { robo = null; return desenhar(); }
+    robo = 'carregando'; desenhar();
+    try { const r = await fetch('/api/elenco'), j = await r.json(); robo = r.ok ? j : { erro: j.error || 'Erro ao consultar o robô.' }; }
+    catch { robo = { erro: 'Erro ao consultar o robô.' }; }
+    desenhar();
+  }
+  async function roboAdd(i) {
+    const { error } = await sb.from('jogadores').insert(linhaRobo(robo.jogadores[i]));
+    error ? toast('Erro ao adicionar: ' + (error.message || '')) : (toast('Jogador adicionado'), await recarregaElenco());
+  }
+  async function roboTodos() {
+    const rows = robo.jogadores.filter((r) => !cadastrado(r)).map(linhaRobo);
+    if (!rows.length || !confirm(`Adicionar ${rows.length} jogadores ao elenco? Eles já aparecem no site.`)) return;
+    const { error } = await sb.from('jogadores').insert(rows);
+    error ? toast('Erro ao adicionar: ' + (error.message || '')) : (toast(`${rows.length} jogadores adicionados`), await recarregaElenco());
+  }
+  async function roboCompleta(i) {
+    const r = robo.jogadores[i], p = cadastrado(r);
+    if (!p) return;
+    const row = {};
+    for (const [k] of CAMPOS_ROBO) if ((p[k] == null || p[k] === '') && r[k] != null && k !== 'nome') row[k] = r[k];
+    if (!Object.keys(row).length) return toast('Nada para completar');
+    const { error } = await sb.from('jogadores').update(row).eq('id', p.id);
+    error ? toast('Erro ao completar') : (toast('Cadastro completado'), await recarregaElenco());
+  }
+  async function recarregaElenco() {
+    const j = await sb.from('jogadores').select('*').order('ordem', { ascending: true });
+    if (!j.error) jogadores = (j.data || []).sort((x, y) => (x.ordem - y.ordem) || ((x.numero ?? 999) - (y.numero ?? 999)));
+    desenhar();
+  }
+
+  /* formulário do jogador + busca por nome no Transfermarkt (a mesma da Apuração: /api/jogadores) */
+  const POS_TM = (p) => { const s = chave(p); if (!s) return ''; if (/goleiro/.test(s)) return 'Goleiro'; if (/lateral|ala/.test(s)) return 'Lateral'; if (/zagueiro|defensor/.test(s)) return 'Zagueiro'; if (/volante|meia|meio/.test(s)) return 'Meia'; if (/atacante|ponta|centroavante/.test(s)) return 'Atacante'; return ''; };
+  function buscaHtml() {
+    if (!busca) return '';
+    if (busca === 'carregando') return '<p class="note" style="margin-top:10px">Pesquisando…</p>';
+    if (busca.erro) return `<p class="note" style="margin-top:10px">${esc(busca.erro)}</p>`;
+    if (!busca.itens.length) return '<p class="note" style="margin-top:10px">Ninguém encontrado. Tente o nome completo ou preencha à mão abaixo.</p>';
+    return `<div style="margin-top:8px">${busca.itens.map((p, i) => `<div class="res"><div><b>${esc(p.name)}</b><br><small>${esc([p.club, p.position, p.birth_date ? 'Nasc.: ' + fmtData(p.birth_date) : ''].filter(Boolean).join(' · '))}</small></div><button class="btn s" data-act="buscaUsa" data-i="${i}">Usar</button></div>`).join('')}</div>`;
+  }
+  function formJogador() {
+    const p = pl, c = (k, n, t = 'text', extra = '') => `<div><label>${n}</label><input type="${t}" value="${esc(p[k] ?? '')}" ${extra} data-p="${k}" data-t="${t}"></div>`;
+    return `<div class="bar"><button class="btn o s" data-act="plFechar">‹ Voltar ao elenco</button><h2 style="margin:0">${p.id ? 'Editar jogador' : 'Novo jogador'}</h2></div>
+      <div class="card"><label for="busca">Buscar jogador pelo nome (Transfermarkt)</label>
+        <div style="display:flex;gap:8px"><input id="busca" placeholder="Ex.: Thiago Galhardo" maxlength="100"><button class="btn" data-act="busca">Buscar</button></div>
+        <div id="busca-r">${buscaHtml()}</div></div>
+      <div class="card"><div class="pj" style="border:0;padding:0 0 14px"><div class="th" id="foto" style="${p.foto ? `background-image:url('${esc(p.foto)}')` : ''}"></div>
+        <div><input type="file" id="foto-f" accept="image/*" hidden><button class="btn o s" data-act="fotoEscolhe">${p.foto ? 'Trocar foto' : 'Enviar foto'}</button> ${p.foto ? '<button class="btn o s" data-act="fotoTira">Tirar foto</button>' : ''}</div><span></span></div>
+        <div class="grid">${c('nome', 'Nome completo *', 'text', 'maxlength="80"')}${c('apelido', 'Nome no site (apelido)', 'text', 'maxlength="40"')}${c('numero', 'Número', 'number', 'min="0" max="99"')}
+        <div><label>Posição</label><select data-p="posicao"><option value="">—</option>${POSICOES.map((x) => `<option ${p.posicao === x ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
+        ${c('nascimento', 'Nascimento', 'date')}${c('naturalidade', 'Naturalidade', 'text', 'maxlength="80" placeholder="Feira de Santana (BA)"')}${c('chegada', 'Chegou ao clube', 'date')}</div>
+        <label class="sw"><input type="checkbox" ${p.ativo ? 'checked' : ''} data-p="ativo" data-t="b">No elenco (aparece no site)</label></div>
+      ${p.id ? '<div class="card"><button class="btn r s" data-act="tiraJogador">Excluir jogador</button> <span class="note" style="margin-left:8px">Para só tirar do site, desmarque "No elenco".</span></div>' : ''}
+      <div class="sticky"><div><button class="btn o" data-act="plFechar">Cancelar</button><button class="btn" data-act="plSalvar">Salvar jogador</button></div></div>`;
+  }
+  async function fazBusca() {
+    const q = ($('busca')?.value || '').trim();
+    if (q.length < 2) return toast('Digite pelo menos 2 letras');
+    busca = 'carregando'; $('busca-r').innerHTML = buscaHtml();
+    try { const r = await fetch('/api/jogadores?q=' + encodeURIComponent(q) + '&page=1', { signal: AbortSignal.timeout(20000) }), j = await r.json(); busca = r.ok ? { itens: Array.isArray(j.items) ? j.items : [] } : { erro: j.error || 'Não foi possível pesquisar.' }; }
+    catch { busca = { erro: 'A busca demorou demais. Tente de novo.' }; }
+    if ($('busca-r')) $('busca-r').innerHTML = buscaHtml();
+  }
+  function buscaUsa(i) {
+    const p = busca?.itens?.[i];
+    if (!p || !pl) return;
+    const completo = p.full_name && p.full_name !== p.name ? p.full_name : p.name;
+    pl.nome = completo; pl.apelido = completo !== p.name ? p.name : pl.apelido || '';
+    if (p.birth_date) pl.nascimento = p.birth_date;
+    const pos = POS_TM(p.position); if (pos) pl.posicao = pos;
+    busca = null; desenhar(); toast('Ficha preenchida. Confira, coloque o número e a foto, e salve.');
+  }
+  /* foto: recorta no centro em 4:5 (800 px de largura) e envia */
+  function recortaFoto(file) {
+    return new Promise((res, rej) => {
+      const img = new Image(), url = URL.createObjectURL(file);
+      img.onload = () => {
+        const alvo = 4 / 5; let sw = img.width, sh = img.height;
+        if (sw / sh > alvo) sw = Math.round(sh * alvo); else sh = Math.round(sw / alvo);
+        const sx = Math.round((img.width - sw) / 2), sy = Math.round((img.height - sh) / 2);
+        const W = Math.min(800, sw), H = Math.round(W / alvo), cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+        cv.getContext('2d').drawImage(img, sx, sy, sw, sh, 0, 0, W, H); URL.revokeObjectURL(url);
+        cv.toBlob((b) => (b ? res(b) : rej(new Error('foto'))), 'image/jpeg', 0.88);
+      };
+      img.onerror = () => rej(new Error('foto')); img.src = url;
+    });
+  }
+  async function enviaFoto(f) {
+    if (!f) return;
+    try {
+      const blob = await recortaFoto(f), path = `elenco/${Date.now()}.jpg`;
+      const { error } = await sb.storage.from('images').upload(path, blob, { contentType: 'image/jpeg' });
+      if (error) return toast('Erro ao enviar a foto');
+      pl.foto = sb.storage.from('images').getPublicUrl(path).data.publicUrl; desenhar();
+    } catch { toast('Não consegui ler essa imagem'); }
+  }
+  async function plSalvar() {
+    const p = pl;
+    if (!String(p.nome || '').trim()) return toast('Escreva o nome do jogador');
+    const row = { nome: p.nome.trim(), apelido: (p.apelido || '').trim() || null, numero: p.numero ?? null, posicao: p.posicao || null, foto: p.foto || null, nascimento: p.nascimento || null, naturalidade: (p.naturalidade || '').trim() || null, chegada: p.chegada || null, ativo: !!p.ativo, ordem: Number(p.ordem) || 0 };
+    const { error } = p.id ? await sb.from('jogadores').update(row).eq('id', p.id) : await sb.from('jogadores').insert(row);
+    if (error) return toast('Erro ao salvar: ' + (error.message || ''));
+    toast('Jogador salvo'); pl = null; await recarregaElenco();
+  }
+  async function tiraJogador() {
+    if (!confirm(`Excluir ${pl.apelido || pl.nome} do cadastro?`)) return;
+    const { error } = await sb.from('jogadores').delete().eq('id', pl.id);
+    error ? toast('Erro ao excluir') : (toast('Jogador excluído'), pl = null, await recarregaElenco());
+  }
+
+  /* ===== TABELA ===== */
+  const COLS = [['pts', 'P'], ['v', 'V'], ['e', 'E'], ['d', 'D'], ['gp', 'GP'], ['gc', 'GC']];
+  function tabela() {
+    const t = base.tabela;
+    if (!t) return `<div class="card"><p class="note" style="margin:0">${ano === 2026 ? 'Sem tabela guardada.' : `A tabela de ${ano} ainda não saiu no ge (o robô só lê a edição atual).`}</p></div>`;
+    return `<div class="bar"><h2>Tabela ${ano}</h2></div><p class="note">Mude só o número que estiver errado e salve. Em amarelo, o que está diferente do robô.</p>
+      <div class="card flush scroll"><table><thead><tr><th>Time</th>${COLS.map(([, n]) => `<th>${n}</th>`).join('')}<th></th></tr></thead><tbody>
+      ${t.times.map((r, i) => { const a = ajusteDe('tabela', r.nome)?.dados || {};
+        return `<tr><td><b>${esc(r.nome)}</b></td>${COLS.map(([k]) => { const v = a[k] ?? r[k]; return `<td><input type="number" min="0" max="999" data-t="${i}" data-k="${k}" value="${v}" class="${a[k] != null && a[k] !== r[k] ? 'ch' : ''}" title="robô: ${r[k]}"></td>`; }).join('')}
+        <td>${ajusteDe('tabela', r.nome) ? `<button class="btn o s" data-act="tabRobo" data-nome="${esc(r.nome)}">robô</button>` : ''}</td></tr>`; }).join('')}</tbody></table></div>
+      <div class="sticky"><div><button class="btn" data-act="tabSalvar">Salvar tabela</button></div></div>`;
+  }
+  async function tabSalvar() {
+    const t = base.tabela, ops = [];
+    t.times.forEach((r, i) => {
+      const dados = {};
+      COLS.forEach(([k]) => { const v = Number(document.querySelector(`[data-t="${i}"][data-k="${k}"]`).value); if (Number.isFinite(v) && v !== r[k]) dados[k] = v; });
+      const old = ajusteDe('tabela', r.nome);
+      if (Object.keys(dados).length) ops.push(sb.from('score_ajustes').upsert({ tipo: 'tabela', temporada: ano, chave: r.nome, dados, oculto: false }, { onConflict: 'tipo,temporada,chave' }));
+      else if (old) ops.push(sb.from('score_ajustes').delete().eq('tipo', 'tabela').eq('temporada', ano).eq('chave', r.nome));
+    });
+    const res = await Promise.all(ops);
+    if (res.some((x) => x.error)) return toast('Erro ao salvar parte da tabela');
+    toast(ops.length ? 'Tabela salva. O site já mostra.' : 'Nada mudou'); carregar();
+  }
+  async function tabRobo(nome) {
+    const { error } = await sb.from('score_ajustes').delete().eq('tipo', 'tabela').eq('temporada', ano).eq('chave', nome);
+    error ? toast('Erro') : (toast(`${nome} voltou ao do robô`), carregar());
+  }
+
+  /* ---------- cliques ---------- */
+  const ACT = {
+    aba: (d) => { aba = d.k; ed = null; pl = null; desenhar(); },
+    novoJogo, editar: (d) => editar(d.key), fechar: () => { ed = null; desenhar(); },
+    voltar: (d) => { ed.atual[d.k] = clone(rv(d.k) ?? null); desenhar(); },
+    poe: (d) => { const v = d.k === 'gols' ? { minute: null, scorer: '' } : d.k === 'lances' ? { min: null, side: 'away', type: 'yellow', player: '' } : ['', 0, 0]; (ed.atual[d.k] = ed.atual[d.k] || []).push(v); desenhar(); },
+    tira: (d) => { ed.atual[d.k].splice(Number(d.i), 1); desenhar(); },
+    salvarJogo, tudoRobo, esconder, apagarJogo,
+    roboAbre, roboAdd: (d) => roboAdd(Number(d.i)), roboTodos, roboCompleta: (d) => roboCompleta(Number(d.i)),
+    jogador: (d) => { busca = null; pl = d.id ? { ...jogadores.find((p) => String(p.id) === d.id) } : { nome: '', apelido: '', numero: null, posicao: '', foto: '', nascimento: '', naturalidade: '', chegada: '', ativo: true, ordem: 0 }; desenhar(); window.scrollTo(0, 0); },
+    plFechar: () => { pl = null; desenhar(); }, plSalvar, tiraJogador,
+    busca: fazBusca, buscaUsa: (d) => buscaUsa(Number(d.i)),
+    fotoEscolhe: () => $('foto-f').click(), fotoTira: () => { pl.foto = ''; desenhar(); },
+    tabSalvar, tabRobo: (d) => tabRobo(d.nome),
+  };
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-act]'); if (b && ACT[b.dataset.act]) ACT[b.dataset.act](b.dataset, b); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'busca') fazBusca(); });
+
+  /* ---------- digitação ---------- */
+  function onEdit(e) {
+    const t = e.target;
+    if (t.id === 'foto-f') return enviaFoto(t.files[0]);
+    if (t.dataset.f && ed) { // campo simples do jogo
+      const k = t.dataset.f; ed.atual[k] = t.dataset.type === 'number' ? numOuNull(t.value) : t.value;
+      t.closest('.f')?.classList.toggle('ch', mudou(k));
+    } else if (t.dataset.l && ed) { // linha de gol / lance
+      const o = ed.atual[t.dataset.l][Number(t.dataset.i)], c = t.dataset.c;
+      const val = t.dataset.t === 'n' ? numOuNull(t.value) : t.dataset.t === 'b' ? t.checked : t.value;
+      if (val === null || val === '' || val === false) delete o[c]; else o[c] = val;
+      if (t.dataset.redraw && e.type === 'change') desenhar();
+    } else if (t.dataset.st !== undefined && ed) { // estatística
+      const s = ed.atual.estatisticas[Number(t.dataset.st)], c = Number(t.dataset.c); s[c] = c ? Number(t.value) || 0 : t.value;
+    } else if (t.dataset.e && ed) { // escalação
+      const en = (ed.atual.escalacoes = ed.atual.escalacoes || { home: { formation: '', coach: '', xi: [], bench: [] }, away: { formation: '', coach: '', xi: [], bench: [] } });
+      const ld = (en[t.dataset.e] = en[t.dataset.e] || { formation: '', coach: '', xi: [], bench: [] }), c = t.dataset.c;
+      if (c === 'xi' || c === 'bench') ld[c] = t.value.split('\n').map((l) => l.trim()).filter(Boolean).map((l) => { const m = l.match(/^(\d{1,3})\s+(.+)$/); return m ? [Number(m[1]), m[2].trim()] : [0, l]; });
+      else ld[c] = t.value;
+    } else if (t.dataset.p && pl) { // jogador
+      pl[t.dataset.p] = t.dataset.t === 'number' ? numOuNull(t.value) : t.dataset.t === 'b' ? t.checked : t.value;
+    } else if (t.dataset.t !== undefined && t.dataset.k && t.closest('table')) { // tabela
+      const i = Number(t.dataset.t), r = base.tabela.times[i], k = t.dataset.k, a = ajusteDe('tabela', r.nome)?.dados || {};
+      t.classList.toggle('ch', Number(t.value) !== r[k]);
+    }
+  }
+  document.addEventListener('input', onEdit);
+  document.addEventListener('change', onEdit);
+})();
+</script>
+</body>
+</html>
