@@ -1,0 +1,3707 @@
+[
+  {
+    "key": "2026-07-19-fluminense-de-feira-feira-fc",
+    "id365": 4760743,
+    "data": "2026-07-19",
+    "hora": "15:00",
+    "casa": "Fluminense de Feira",
+    "fora": "Feira FC",
+    "golsCasa": 2,
+    "golsFora": 0,
+    "escudoCasa": "/escudos/fluminense-de-feira.png",
+    "escudoFora": "/escudo-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "semifinal (volta)",
+    "estadio": "Estádio Alberto Oliveira",
+    "gols": [],
+    "lances": [
+      {
+        "min": 8,
+        "side": "home",
+        "type": "goal",
+        "player": "Tiago Recife"
+      },
+      {
+        "min": 15,
+        "side": "home",
+        "type": "goal",
+        "player": "Erick Daltro"
+      },
+      {
+        "min": 25,
+        "side": "home",
+        "type": "yellow",
+        "player": "Erick Daltro"
+      },
+      {
+        "min": 44,
+        "side": "home",
+        "type": "yellow",
+        "player": "Tiago Recife"
+      },
+      {
+        "min": 46,
+        "side": "away",
+        "type": "sub",
+        "player": "Yuri Merlim",
+        "other": "Yago"
+      },
+      {
+        "min": 55,
+        "side": "home",
+        "type": "red",
+        "player": "Rhuan"
+      },
+      {
+        "min": 59,
+        "side": "away",
+        "type": "yellow",
+        "player": "Ronan"
+      },
+      {
+        "min": 64,
+        "side": "away",
+        "type": "yellow",
+        "player": "Yuri Merlim"
+      },
+      {
+        "min": 64,
+        "side": "away",
+        "type": "sub",
+        "player": "Fabrício Neguinho",
+        "other": "Radeche"
+      },
+      {
+        "min": 70,
+        "side": "home",
+        "type": "sub",
+        "player": "Gabriel Carioca",
+        "other": "Erick Daltro"
+      },
+      {
+        "min": 70,
+        "side": "home",
+        "type": "sub",
+        "player": "Mariano",
+        "other": "Nael"
+      },
+      {
+        "min": 71,
+        "side": "home",
+        "type": "yellow",
+        "player": "Jô"
+      },
+      {
+        "min": 74,
+        "side": "home",
+        "type": "sub",
+        "player": "Carlos Henrique",
+        "other": "Jô"
+      },
+      {
+        "min": 74,
+        "side": "home",
+        "type": "sub",
+        "player": "Elivelton",
+        "other": "Cássio"
+      },
+      {
+        "min": 75,
+        "side": "away",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "William"
+      },
+      {
+        "min": 75,
+        "side": "away",
+        "type": "sub",
+        "player": "Brito",
+        "other": "Thiago Galhardo"
+      },
+      {
+        "min": 81,
+        "side": "away",
+        "type": "sub",
+        "player": "Luciano Grafite",
+        "other": "Ronan"
+      },
+      {
+        "min": 87,
+        "side": "home",
+        "type": "sub",
+        "player": "Gustavo Custódio",
+        "other": "Zé Gatinha"
+      },
+      {
+        "min": 89,
+        "side": "away",
+        "type": "yellow",
+        "player": "Eduardo"
+      },
+      {
+        "min": 90,
+        "plus": 1,
+        "side": "away",
+        "type": "yellow",
+        "player": "Rogerinho"
+      },
+      {
+        "min": 90,
+        "plus": 6,
+        "side": "away",
+        "type": "yellow",
+        "player": "Ferreira"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-07-19-fluminense-de-feira-feira-fc/12284672",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edu Silva",
+        "xi": [
+          [
+            1,
+            "André Lucas"
+          ],
+          [
+            13,
+            "Diego Bolt"
+          ],
+          [
+            15,
+            "Sérgio Baiano"
+          ],
+          [
+            4,
+            "Caíque Baiano"
+          ],
+          [
+            6,
+            "Erick Daltro"
+          ],
+          [
+            25,
+            "Zé Gatinha"
+          ],
+          [
+            5,
+            "Jô"
+          ],
+          [
+            8,
+            "Rhuan"
+          ],
+          [
+            20,
+            "Nael"
+          ],
+          [
+            7,
+            "Cássio"
+          ],
+          [
+            9,
+            "Tiago Recife"
+          ]
+        ],
+        "bench": [
+          [
+            23,
+            "Pedro Antônio"
+          ],
+          [
+            16,
+            "Gabriel Carioca"
+          ],
+          [
+            2,
+            "Carlos Henrique"
+          ],
+          [
+            3,
+            "William Mineiro"
+          ],
+          [
+            14,
+            "Mariano"
+          ],
+          [
+            18,
+            "Elivelton"
+          ],
+          [
+            10,
+            "João Grilo"
+          ],
+          [
+            19,
+            "Claudinei"
+          ],
+          [
+            21,
+            "Kauan Jesus"
+          ],
+          [
+            11,
+            "Marcinho"
+          ],
+          [
+            17,
+            "Gustavo Custódio"
+          ],
+          [
+            22,
+            "Wesley Pratti"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            2,
+            "Radeche"
+          ],
+          [
+            3,
+            "Eduardo"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            34,
+            "Yago"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            23,
+            "Janilson"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            91,
+            "Mateus Santana"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            16,
+            "Yuri Merlim"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Emerson Ricardo Andrade",
+    "transmissao": "TVE Bahia, YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-07-12-feira-fc-fluminense-de-feira",
+    "id365": 4760747,
+    "data": "2026-07-12",
+    "hora": "15:00",
+    "casa": "Feira FC",
+    "fora": "Fluminense de Feira",
+    "golsCasa": 0,
+    "golsFora": 0,
+    "escudoCasa": "/escudo-feira.png",
+    "escudoFora": "/escudos/fluminense-de-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "semifinal (ida)",
+    "estadio": "Estádio Jodilton Souza",
+    "gols": [],
+    "lances": [
+      {
+        "min": 12,
+        "side": "home",
+        "type": "yellow",
+        "player": "Ferreira"
+      },
+      {
+        "min": 58,
+        "side": "home",
+        "type": "sub",
+        "player": "Brito",
+        "other": "Thiago Galhardo"
+      },
+      {
+        "min": 67,
+        "side": "away",
+        "type": "sub",
+        "player": "Gabriel Carioca",
+        "other": "Erick Daltro"
+      },
+      {
+        "min": 78,
+        "side": "home",
+        "type": "yellow",
+        "player": "William"
+      },
+      {
+        "min": 78,
+        "side": "home",
+        "type": "sub",
+        "player": "Radeche",
+        "other": "Rogerinho"
+      },
+      {
+        "min": 82,
+        "side": "away",
+        "type": "yellow",
+        "player": "Jô"
+      },
+      {
+        "min": 83,
+        "side": "away",
+        "type": "sub",
+        "player": "Mariano",
+        "other": "Jô"
+      },
+      {
+        "min": 83,
+        "side": "away",
+        "type": "sub",
+        "player": "Elivelton",
+        "other": "Cássio"
+      },
+      {
+        "min": 90,
+        "side": "home",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "Eduardo"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-07-12-feira-fc-fluminense-de-feira/12284670",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            3,
+            "Eduardo"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            34,
+            "Yago"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            2,
+            "Radeche"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            91,
+            "Mateus Santana"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            16,
+            "Yuri Merlim"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edu Silva",
+        "xi": [
+          [
+            1,
+            "André Lucas"
+          ],
+          [
+            13,
+            "Diego Bolt"
+          ],
+          [
+            15,
+            "Sérgio Baiano"
+          ],
+          [
+            4,
+            "Caíque Baiano"
+          ],
+          [
+            6,
+            "Erick Daltro"
+          ],
+          [
+            25,
+            "Zé Gatinha"
+          ],
+          [
+            5,
+            "Jô"
+          ],
+          [
+            8,
+            "Rhuan"
+          ],
+          [
+            20,
+            "Nael"
+          ],
+          [
+            7,
+            "Cássio"
+          ],
+          [
+            9,
+            "Tiago Recife"
+          ]
+        ],
+        "bench": [
+          [
+            23,
+            "Pedro Antônio"
+          ],
+          [
+            16,
+            "Gabriel Carioca"
+          ],
+          [
+            2,
+            "Carlos Henrique"
+          ],
+          [
+            3,
+            "William Mineiro"
+          ],
+          [
+            14,
+            "Mariano"
+          ],
+          [
+            18,
+            "Elivelton"
+          ],
+          [
+            10,
+            "João Grilo"
+          ],
+          [
+            19,
+            "Claudinei"
+          ],
+          [
+            21,
+            "Kauan Jesus"
+          ],
+          [
+            11,
+            "Marcinho"
+          ],
+          [
+            17,
+            "Gustavo Custódio"
+          ],
+          [
+            22,
+            "Wesley Pratti"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Emerson Souza Silva",
+    "transmissao": "TVE Bahia, YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-07-05-jacobina-ba-feira-fc",
+    "id365": 4713767,
+    "data": "2026-07-05",
+    "hora": "15:00",
+    "casa": "Jacobina-BA",
+    "fora": "Feira FC",
+    "golsCasa": 0,
+    "golsFora": 5,
+    "escudoCasa": "/escudos/jacobina-ba.png",
+    "escudoFora": "/escudo-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "9ª rodada",
+    "estadio": "Estádio Municipal José Rocha",
+    "gols": [
+      {
+        "minute": 3,
+        "scorer": "Thiago Galhardo"
+      },
+      {
+        "minute": 50,
+        "scorer": "Thiago Galhardo"
+      },
+      {
+        "minute": 57,
+        "scorer": "Jonas"
+      },
+      {
+        "minute": 63,
+        "scorer": "Jonas"
+      },
+      {
+        "minute": 64,
+        "scorer": "Jonas"
+      }
+    ],
+    "lances": [
+      {
+        "min": 25,
+        "side": "away",
+        "type": "yellow",
+        "player": "Eduardo"
+      },
+      {
+        "min": 45,
+        "side": "home",
+        "type": "yellow",
+        "player": "Pedro"
+      },
+      {
+        "min": 46,
+        "side": "away",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "William"
+      },
+      {
+        "min": 46,
+        "side": "away",
+        "type": "sub",
+        "player": "Jonas",
+        "other": "Alvinho"
+      },
+      {
+        "min": 55,
+        "side": "away",
+        "type": "yellow",
+        "player": "Alex Cazumba"
+      },
+      {
+        "min": 56,
+        "side": "home",
+        "type": "yellow",
+        "player": "Gustavo Motta"
+      },
+      {
+        "min": 63,
+        "side": "home",
+        "type": "sub",
+        "player": "Luanderson",
+        "other": "Alan"
+      },
+      {
+        "min": 66,
+        "side": "home",
+        "type": "sub",
+        "player": "Kaique Souza",
+        "other": "Gustavo Silva"
+      },
+      {
+        "min": 66,
+        "side": "home",
+        "type": "sub",
+        "player": "Hiyan Delfino",
+        "other": "Liedson"
+      },
+      {
+        "min": 66,
+        "side": "home",
+        "type": "sub",
+        "player": "Hyan",
+        "other": "Gustavo Motta"
+      },
+      {
+        "min": 66,
+        "side": "away",
+        "type": "sub",
+        "player": "Johnata",
+        "other": "Ferreira"
+      },
+      {
+        "min": 69,
+        "side": "away",
+        "type": "sub",
+        "player": "Marcos Vinicius",
+        "other": "Dodô"
+      },
+      {
+        "min": 76,
+        "side": "away",
+        "type": "sub",
+        "player": "Alan Rilbertt",
+        "other": "Bahia"
+      },
+      {
+        "min": 78,
+        "side": "home",
+        "type": "sub",
+        "player": "José Ricardo",
+        "other": "Kayke"
+      },
+      {
+        "min": 86,
+        "side": "home",
+        "type": "yellow",
+        "player": "Kaique"
+      },
+      {
+        "min": 86,
+        "side": "home",
+        "type": "yellow",
+        "player": "Thierry"
+      },
+      {
+        "min": 89,
+        "side": "home",
+        "type": "yellow",
+        "player": "Kaique Souza"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-07-05-jacobina-feira-fc/12128711",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edson Silva",
+        "xi": [
+          [
+            1,
+            "Pedro"
+          ],
+          [
+            4,
+            "Xandão"
+          ],
+          [
+            6,
+            "Kaique"
+          ],
+          [
+            11,
+            "Gustavo Silva"
+          ],
+          [
+            2,
+            "Alan"
+          ],
+          [
+            3,
+            "João Souza"
+          ],
+          [
+            5,
+            "Liedson"
+          ],
+          [
+            7,
+            "PH"
+          ],
+          [
+            8,
+            "Gustavo Motta"
+          ],
+          [
+            10,
+            "Thierry"
+          ],
+          [
+            9,
+            "Kayke"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Carlos Germano"
+          ],
+          [
+            13,
+            "José Ricardo"
+          ],
+          [
+            16,
+            "Mathias"
+          ],
+          [
+            14,
+            "Luanderson"
+          ],
+          [
+            15,
+            "Willian"
+          ],
+          [
+            17,
+            "Kaique Souza"
+          ],
+          [
+            18,
+            "Hiyan Delfino"
+          ],
+          [
+            19,
+            "Alex Santana"
+          ],
+          [
+            20,
+            "Hyan"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            23,
+            "Janilson"
+          ],
+          [
+            3,
+            "Eduardo"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            34,
+            "Yago"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            2,
+            "Radeche"
+          ],
+          [
+            33,
+            "Marcos Vinicius"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            91,
+            "Mateus Santana"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            27,
+            "Jonas"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Bruno Nogueira Prado",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-06-20-feira-fc-redencao",
+    "id365": 4713770,
+    "data": "2026-06-20",
+    "hora": "16:00",
+    "casa": "Feira FC",
+    "fora": "Redenção",
+    "golsCasa": 0,
+    "golsFora": 0,
+    "escudoCasa": "/escudo-feira.png",
+    "escudoFora": "/escudos/redencao.png",
+    "competicao": "Baiano Série B",
+    "fase": "8ª rodada",
+    "estadio": "Estádio Jodilton Souza",
+    "gols": [],
+    "lances": [
+      {
+        "min": 20,
+        "side": "away",
+        "type": "sub",
+        "player": "Douglas Souza",
+        "other": "Hugo De Oliveira"
+      },
+      {
+        "min": 46,
+        "side": "home",
+        "type": "sub",
+        "player": "Flávio",
+        "other": "Jardel"
+      },
+      {
+        "min": 46,
+        "side": "home",
+        "type": "sub",
+        "player": "Yuri Merlim",
+        "other": "Brito"
+      },
+      {
+        "min": 61,
+        "side": "away",
+        "type": "yellow",
+        "player": "Jean Peres"
+      },
+      {
+        "min": 70,
+        "side": "home",
+        "type": "sub",
+        "player": "Jonas",
+        "other": "Rogerinho"
+      },
+      {
+        "min": 70,
+        "side": "away",
+        "type": "sub",
+        "player": "Guilherme Souza",
+        "other": "Enzo"
+      },
+      {
+        "min": 70,
+        "side": "away",
+        "type": "sub",
+        "player": "Gabriel Silva",
+        "other": "Jou Silva"
+      },
+      {
+        "min": 71,
+        "side": "home",
+        "type": "yellow",
+        "player": "Jardel"
+      },
+      {
+        "min": 74,
+        "side": "away",
+        "type": "sub",
+        "player": "Christian",
+        "other": "Danilo"
+      },
+      {
+        "min": 74,
+        "side": "away",
+        "type": "sub",
+        "player": "Guilherme Ferreira",
+        "other": "Felipinho"
+      },
+      {
+        "min": 76,
+        "side": "home",
+        "type": "yellow",
+        "player": "Mateus Santana"
+      },
+      {
+        "min": 79,
+        "side": "home",
+        "type": "sub",
+        "player": "Alvinho",
+        "other": "Ronan"
+      },
+      {
+        "min": 81,
+        "side": "home",
+        "type": "sub",
+        "player": "Gianlucas",
+        "other": "Bahia"
+      },
+      {
+        "min": 85,
+        "side": "home",
+        "type": "yellow",
+        "player": "William"
+      },
+      {
+        "min": 88,
+        "side": "away",
+        "type": "yellow",
+        "player": "Leanderson"
+      },
+      {
+        "min": 90,
+        "plus": 4,
+        "side": "away",
+        "type": "yellow",
+        "player": "Gabriel Silva"
+      },
+      {
+        "min": 90,
+        "plus": 5,
+        "side": "away",
+        "type": "red",
+        "player": "Leanderson"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-06-20-feira-fc-redencao-ba/12128707",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            2,
+            "Radeche"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            91,
+            "Mateus Santana"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            33,
+            "Marcos Vinicius"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            3,
+            "Eduardo"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            34,
+            "Yago"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            27,
+            "Jonas"
+          ],
+          [
+            16,
+            "Yuri Merlim"
+          ],
+          [
+            73,
+            "Gianlucas"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Jaime Braga",
+        "xi": [
+          [
+            1,
+            "Henrique"
+          ],
+          [
+            4,
+            "Danilo"
+          ],
+          [
+            6,
+            "Enzo"
+          ],
+          [
+            5,
+            "Igor Raul"
+          ],
+          [
+            2,
+            "Lucas Rocha"
+          ],
+          [
+            3,
+            "Leanderson"
+          ],
+          [
+            8,
+            "Jean Peres"
+          ],
+          [
+            10,
+            "Hugo De Oliveira"
+          ],
+          [
+            11,
+            "Felipinho"
+          ],
+          [
+            7,
+            "Ivisson"
+          ],
+          [
+            99,
+            "Jou Silva"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Cauã"
+          ],
+          [
+            13,
+            "Christian"
+          ],
+          [
+            15,
+            "Guilherme Ferreira"
+          ],
+          [
+            16,
+            "Ian Santos"
+          ],
+          [
+            20,
+            "Matheus Miguez"
+          ],
+          [
+            14,
+            "Guilherme Souza"
+          ],
+          [
+            19,
+            "Douglas Souza"
+          ],
+          [
+            22,
+            "Jordi"
+          ],
+          [
+            9,
+            "Gabriel Silva"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Emerson Ricardo Andrade",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-06-14-grapiuna-feira-fc",
+    "id365": 4713937,
+    "data": "2026-06-14",
+    "hora": "15:00",
+    "casa": "Grapiúna",
+    "fora": "Feira FC",
+    "golsCasa": 0,
+    "golsFora": 7,
+    "escudoCasa": "/escudos/grapiuna.png",
+    "escudoFora": "/escudo-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "7ª rodada",
+    "estadio": "Estádio Alberto Oliveira",
+    "gols": [
+      {
+        "minute": 37,
+        "scorer": "Ronan"
+      },
+      {
+        "minute": 63,
+        "scorer": "Brito",
+        "penalty": true
+      },
+      {
+        "minute": 67,
+        "scorer": "Brito"
+      },
+      {
+        "minute": 77,
+        "scorer": "Flávio"
+      },
+      {
+        "minute": 78,
+        "scorer": "Alvinho"
+      },
+      {
+        "minute": 88,
+        "scorer": "Alvinho"
+      },
+      {
+        "minute": 82,
+        "scorer": "Gianlucas"
+      }
+    ],
+    "lances": [
+      {
+        "min": 40,
+        "side": "home",
+        "type": "yellow",
+        "player": "Diego"
+      },
+      {
+        "min": 44,
+        "side": "home",
+        "type": "sub",
+        "player": "Carlos Eduardo",
+        "other": "Davi Oliveira"
+      },
+      {
+        "min": 45,
+        "plus": 1,
+        "side": "away",
+        "type": "sub",
+        "player": "Gianlucas",
+        "other": "Lucaneta"
+      },
+      {
+        "min": 46,
+        "side": "home",
+        "type": "sub",
+        "player": "Eduardo",
+        "other": "Robert"
+      },
+      {
+        "min": 57,
+        "side": "home",
+        "type": "yellow",
+        "player": "Pedrinho"
+      },
+      {
+        "min": 60,
+        "side": "away",
+        "type": "sub",
+        "player": "Flávio",
+        "other": "Guilherme Bastos"
+      },
+      {
+        "min": 60,
+        "side": "away",
+        "type": "sub",
+        "player": "Yuri Merlim",
+        "other": "Ronan"
+      },
+      {
+        "min": 62,
+        "side": "home",
+        "type": "yellow",
+        "player": "Pablo"
+      },
+      {
+        "min": 64,
+        "side": "home",
+        "type": "sub",
+        "player": "Davi Roma",
+        "other": "Carlos Richard"
+      },
+      {
+        "min": 64,
+        "side": "home",
+        "type": "sub",
+        "player": "Rica",
+        "other": "Biguinha"
+      },
+      {
+        "min": 68,
+        "side": "away",
+        "type": "yellow",
+        "player": "Ferreira"
+      },
+      {
+        "min": 72,
+        "side": "away",
+        "type": "sub",
+        "player": "Alan Rilbertt",
+        "other": "Ferreira"
+      },
+      {
+        "min": 72,
+        "side": "away",
+        "type": "sub",
+        "player": "Alvinho",
+        "other": "Fabrício Neguinho"
+      },
+      {
+        "min": 75,
+        "side": "home",
+        "type": "sub",
+        "player": "Jefferson Portugal",
+        "other": "Jefferson"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-06-14-grapiuna-feira-fc/12128705",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Thalisson Rocha",
+        "xi": [
+          [
+            1,
+            "Izaías"
+          ],
+          [
+            3,
+            "Diego"
+          ],
+          [
+            5,
+            "Erick"
+          ],
+          [
+            6,
+            "Pedrinho"
+          ],
+          [
+            4,
+            "Davi Oliveira"
+          ],
+          [
+            8,
+            "Liniker"
+          ],
+          [
+            2,
+            "Pablo"
+          ],
+          [
+            9,
+            "Carlos Richard"
+          ],
+          [
+            10,
+            "Robert"
+          ],
+          [
+            11,
+            "Jefferson"
+          ],
+          [
+            7,
+            "Biguinha"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Isael"
+          ],
+          [
+            16,
+            "Carlos Eduardo"
+          ],
+          [
+            13,
+            "Davison"
+          ],
+          [
+            15,
+            "Eduardo"
+          ],
+          [
+            22,
+            "Luis Henrique"
+          ],
+          [
+            14,
+            "Davi Roma"
+          ],
+          [
+            17,
+            "Jefferson Portugal"
+          ],
+          [
+            19,
+            "Hanns Miller"
+          ],
+          [
+            20,
+            "Rica"
+          ],
+          [
+            18,
+            "Davi Capela"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            2,
+            "Radeche"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            10,
+            "Lucaneta"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            7,
+            "Ronan"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            23,
+            "Janilson"
+          ],
+          [
+            33,
+            "Marcos Vinicius"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            21,
+            "Antonio Victor"
+          ],
+          [
+            34,
+            "Yago"
+          ],
+          [
+            91,
+            "Mateus Santana"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            16,
+            "Yuri Merlim"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            73,
+            "Gianlucas"
+          ],
+          [
+            18,
+            "Alvinho"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Bruno Fernandez Moreira",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-06-07-feira-fc-ssa",
+    "id365": 4713509,
+    "data": "2026-06-07",
+    "hora": "16:00",
+    "casa": "Feira FC",
+    "fora": "SSA",
+    "golsCasa": 1,
+    "golsFora": 0,
+    "escudoCasa": "/escudo-feira.png",
+    "escudoFora": "/escudos/ssa.png",
+    "competicao": "Baiano Série B",
+    "fase": "6ª rodada",
+    "estadio": "SuperBet Arena",
+    "gols": [
+      {
+        "minute": 25,
+        "scorer": "Brito"
+      }
+    ],
+    "lances": [
+      {
+        "min": 7,
+        "side": "home",
+        "type": "yellow",
+        "player": "Rogerinho"
+      },
+      {
+        "min": 7,
+        "side": "away",
+        "type": "yellow",
+        "player": "Lídio"
+      },
+      {
+        "min": 34,
+        "side": "home",
+        "type": "sub",
+        "player": "Jaques",
+        "other": "William"
+      },
+      {
+        "min": 68,
+        "side": "away",
+        "type": "sub",
+        "player": "Thiaguinho",
+        "other": "Lídio"
+      },
+      {
+        "min": 72,
+        "side": "home",
+        "type": "sub",
+        "player": "Radeche",
+        "other": "Rogerinho"
+      },
+      {
+        "min": 72,
+        "side": "home",
+        "type": "sub",
+        "player": "Gianlucas",
+        "other": "Brito"
+      },
+      {
+        "min": 78,
+        "side": "away",
+        "type": "sub",
+        "player": "Guiga",
+        "other": "Willian Kaefer"
+      },
+      {
+        "min": 78,
+        "side": "away",
+        "type": "sub",
+        "player": "Douglas",
+        "other": "Ruan Levine"
+      },
+      {
+        "min": 80,
+        "side": "home",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "Alex Cazumba"
+      },
+      {
+        "min": 80,
+        "side": "home",
+        "type": "sub",
+        "player": "Jardel",
+        "other": "Thiago Galhardo"
+      },
+      {
+        "min": 85,
+        "side": "away",
+        "type": "sub",
+        "player": "Mariano",
+        "other": "Edi Carlos"
+      },
+      {
+        "min": 85,
+        "side": "away",
+        "type": "sub",
+        "player": "Deivinho",
+        "other": "Marcelinho"
+      },
+      {
+        "min": 88,
+        "side": "away",
+        "type": "yellow",
+        "player": "Mariano"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-06-07-feira-fc-ssa-fc/12128696",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            2,
+            "Radeche"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            21,
+            "Antonio Victor"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            73,
+            "Gianlucas"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Fernando Almeida",
+        "xi": [
+          [
+            12,
+            "Adilson"
+          ],
+          [
+            14,
+            "Gabriel Gomes"
+          ],
+          [
+            16,
+            "Brandão"
+          ],
+          [
+            22,
+            "Edi Carlos"
+          ],
+          [
+            4,
+            "Luanderson"
+          ],
+          [
+            5,
+            "Lídio"
+          ],
+          [
+            10,
+            "Marcelinho"
+          ],
+          [
+            25,
+            "Willian Kaefer"
+          ],
+          [
+            8,
+            "Da Ilha"
+          ],
+          [
+            11,
+            "Kaynan"
+          ],
+          [
+            7,
+            "Ruan Levine"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Arthur Doria"
+          ],
+          [
+            6,
+            "Padilha"
+          ],
+          [
+            15,
+            "Richard"
+          ],
+          [
+            20,
+            "Guiga"
+          ],
+          [
+            3,
+            "Samir"
+          ],
+          [
+            17,
+            "Douglas"
+          ],
+          [
+            18,
+            "Mariano"
+          ],
+          [
+            2,
+            "Deivinho"
+          ],
+          [
+            21,
+            "Thiaguinho"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Marielson Silva",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-05-30-leonico-feira-fc",
+    "id365": 4713503,
+    "data": "2026-05-30",
+    "hora": "17:00",
+    "casa": "Leônico",
+    "fora": "Feira FC",
+    "golsCasa": 0,
+    "golsFora": 6,
+    "escudoCasa": "/escudos/leonico.png",
+    "escudoFora": "/escudo-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "5ª rodada",
+    "estadio": "SuperBet Arena",
+    "gols": [
+      {
+        "minute": 3,
+        "scorer": "Ronan"
+      },
+      {
+        "minute": 7,
+        "scorer": "William"
+      },
+      {
+        "minute": 45,
+        "scorer": "Thiago Galhardo"
+      },
+      {
+        "minute": 59,
+        "scorer": "Thiago Galhardo"
+      },
+      {
+        "minute": 49,
+        "scorer": "Rogerinho"
+      },
+      {
+        "minute": 86,
+        "scorer": "Elivelton"
+      }
+    ],
+    "lances": [
+      {
+        "min": 37,
+        "side": "home",
+        "type": "yellow",
+        "player": "Mathues Amaral"
+      },
+      {
+        "min": 46,
+        "side": "home",
+        "type": "sub",
+        "player": "Michel Yan",
+        "other": "Fabrício"
+      },
+      {
+        "min": 59,
+        "side": "home",
+        "type": "sub",
+        "player": "Gustavo Reis",
+        "other": "Julio César"
+      },
+      {
+        "min": 69,
+        "side": "away",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "Alex Cazumba"
+      },
+      {
+        "min": 69,
+        "side": "away",
+        "type": "sub",
+        "player": "Flávio",
+        "other": "Bahia"
+      },
+      {
+        "min": 71,
+        "side": "away",
+        "type": "sub",
+        "player": "Lucaneta",
+        "other": "Ronan"
+      },
+      {
+        "min": 76,
+        "side": "home",
+        "type": "yellow",
+        "player": "Marcus Vinícius"
+      },
+      {
+        "min": 76,
+        "side": "home",
+        "type": "sub",
+        "player": "Juninho Milheiro",
+        "other": "Geferson"
+      },
+      {
+        "min": 76,
+        "side": "home",
+        "type": "sub",
+        "player": "Luty",
+        "other": "Rander"
+      },
+      {
+        "min": 77,
+        "side": "home",
+        "type": "yellow",
+        "player": "Elisson"
+      },
+      {
+        "min": 80,
+        "side": "away",
+        "type": "sub",
+        "player": "Antonio Victor",
+        "other": "Rogerinho"
+      },
+      {
+        "min": 80,
+        "side": "away",
+        "type": "sub",
+        "player": "Alvinho",
+        "other": "Dodô"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-05-30-leonico-feira-fc/12128691",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Tiago Longo",
+        "xi": [
+          [
+            1,
+            "Marcus Vinícius"
+          ],
+          [
+            4,
+            "Edilton"
+          ],
+          [
+            3,
+            "Edgard Barreto"
+          ],
+          [
+            11,
+            "Geferson"
+          ],
+          [
+            2,
+            "Elisson"
+          ],
+          [
+            5,
+            "Gabriel Maia"
+          ],
+          [
+            6,
+            "Mathues Amaral"
+          ],
+          [
+            8,
+            "Zum"
+          ],
+          [
+            10,
+            "Rander"
+          ],
+          [
+            7,
+            "Fabrício"
+          ],
+          [
+            9,
+            "Julio César"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Kelvin Kauan"
+          ],
+          [
+            23,
+            "Renato"
+          ],
+          [
+            21,
+            "Juninho Milheiro"
+          ],
+          [
+            13,
+            "Caio Rocha"
+          ],
+          [
+            14,
+            "Binho"
+          ],
+          [
+            15,
+            "Vitor Luis"
+          ],
+          [
+            16,
+            "Lucas Reis"
+          ],
+          [
+            17,
+            "Luty"
+          ],
+          [
+            20,
+            "Nickson"
+          ],
+          [
+            18,
+            "Gustavo Reis"
+          ],
+          [
+            19,
+            "Michel Yan"
+          ],
+          [
+            22,
+            "Neto"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            23,
+            "Janilson"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            21,
+            "Antonio Victor"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            10,
+            "Lucaneta"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Ricarle Gustavo Goncalves Batista",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": [
+      [
+        "Posse de bola",
+        46,
+        54
+      ],
+      [
+        "Total de finalizações",
+        9,
+        20
+      ],
+      [
+        "Finalizações no alvo",
+        4,
+        10
+      ],
+      [
+        "Escanteios",
+        3,
+        12
+      ],
+      [
+        "Impedimentos",
+        2,
+        1
+      ],
+      [
+        "Finalizações para fora",
+        5,
+        10
+      ],
+      [
+        "Tiros livres",
+        12,
+        12
+      ],
+      [
+        "Laterais",
+        12,
+        18
+      ],
+      [
+        "Tiros de meta",
+        14,
+        10
+      ]
+    ]
+  },
+  {
+    "key": "2026-05-23-feira-fc-fluminense-de-feira",
+    "id365": 4713502,
+    "data": "2026-05-23",
+    "hora": "19:00",
+    "casa": "Feira FC",
+    "fora": "Fluminense de Feira",
+    "golsCasa": 1,
+    "golsFora": 2,
+    "escudoCasa": "/escudo-feira.png",
+    "escudoFora": "/escudos/fluminense-de-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "4ª rodada",
+    "estadio": "SuperBet Arena",
+    "gols": [
+      {
+        "minute": 2,
+        "scorer": "Rogerinho"
+      }
+    ],
+    "lances": [
+      {
+        "min": 26,
+        "side": "home",
+        "type": "yellow",
+        "player": "Ferreira"
+      },
+      {
+        "min": 49,
+        "side": "away",
+        "type": "goal",
+        "player": "Zé Gatinha"
+      },
+      {
+        "min": 50,
+        "side": "away",
+        "type": "yellow",
+        "player": "Zé Gatinha"
+      },
+      {
+        "min": 51,
+        "side": "away",
+        "type": "yellow",
+        "player": "Sérgio Baiano"
+      },
+      {
+        "min": 55,
+        "side": "away",
+        "type": "goal",
+        "player": "Zé Gatinha"
+      },
+      {
+        "min": 63,
+        "side": "home",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "Alex Cazumba"
+      },
+      {
+        "min": 63,
+        "side": "home",
+        "type": "sub",
+        "player": "Fabrício Neguinho",
+        "other": "Brito"
+      },
+      {
+        "min": 71,
+        "side": "away",
+        "type": "sub",
+        "player": "Gabriel Carioca",
+        "other": "Erick Daltro"
+      },
+      {
+        "min": 71,
+        "side": "away",
+        "type": "sub",
+        "player": "Elivelton",
+        "other": "Rhuan"
+      },
+      {
+        "min": 71,
+        "side": "away",
+        "type": "sub",
+        "player": "Gustavo Custódio",
+        "other": "Cássio"
+      },
+      {
+        "min": 72,
+        "side": "away",
+        "type": "yellow",
+        "player": "Tiago Recife"
+      },
+      {
+        "min": 77,
+        "side": "home",
+        "type": "sub",
+        "player": "Flávio",
+        "other": "Ferreira"
+      },
+      {
+        "min": 77,
+        "side": "home",
+        "type": "sub",
+        "player": "Luciano Grafite",
+        "other": "Dodô"
+      },
+      {
+        "min": 78,
+        "side": "away",
+        "type": "sub",
+        "player": "Mariano",
+        "other": "Jô"
+      },
+      {
+        "min": 85,
+        "side": "home",
+        "type": "sub",
+        "player": "Jaques",
+        "other": "Elivelton"
+      },
+      {
+        "min": 86,
+        "side": "away",
+        "type": "sub",
+        "player": "Carlos Henrique",
+        "other": "Diego Bolt"
+      },
+      {
+        "min": 89,
+        "side": "home",
+        "type": "yellow",
+        "player": "Flávio"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-05-23-feira-fc-fluminense-de-feira/12128686",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            23,
+            "Janilson"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            21,
+            "Antonio Victor"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            10,
+            "Lucaneta"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edu Silva",
+        "xi": [
+          [
+            1,
+            "André Lucas"
+          ],
+          [
+            13,
+            "Diego Bolt"
+          ],
+          [
+            15,
+            "Sérgio Baiano"
+          ],
+          [
+            4,
+            "Caíque Baiano"
+          ],
+          [
+            6,
+            "Erick Daltro"
+          ],
+          [
+            25,
+            "Zé Gatinha"
+          ],
+          [
+            5,
+            "Jô"
+          ],
+          [
+            8,
+            "Rhuan"
+          ],
+          [
+            20,
+            "Nael"
+          ],
+          [
+            7,
+            "Cássio"
+          ],
+          [
+            9,
+            "Tiago Recife"
+          ]
+        ],
+        "bench": [
+          [
+            23,
+            "Pedro Antônio"
+          ],
+          [
+            16,
+            "Gabriel Carioca"
+          ],
+          [
+            2,
+            "Carlos Henrique"
+          ],
+          [
+            3,
+            "William Mineiro"
+          ],
+          [
+            17,
+            "Mariano"
+          ],
+          [
+            18,
+            "Elivelton"
+          ],
+          [
+            10,
+            "João Grilo"
+          ],
+          [
+            19,
+            "Claudinei"
+          ],
+          [
+            21,
+            "Kauan Jesus"
+          ],
+          [
+            11,
+            "Marcinho"
+          ],
+          [
+            14,
+            "Gustavo Custódio"
+          ],
+          [
+            22,
+            "Wesley Pratti"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Emerson Ricardo Andrade",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": [
+      [
+        "Posse de bola",
+        53,
+        47
+      ],
+      [
+        "Total de finalizações",
+        7,
+        21
+      ],
+      [
+        "Finalizações no alvo",
+        3,
+        10
+      ],
+      [
+        "Escanteios",
+        4,
+        6
+      ],
+      [
+        "Impedimentos",
+        1,
+        1
+      ],
+      [
+        "Finalizações para fora",
+        4,
+        11
+      ],
+      [
+        "Tiros livres",
+        18,
+        21
+      ],
+      [
+        "Laterais",
+        24,
+        22
+      ],
+      [
+        "Tiros de meta",
+        16,
+        7
+      ]
+    ]
+  },
+  {
+    "key": "2026-05-17-barreiras-feira-fc",
+    "id365": 4713286,
+    "data": "2026-05-17",
+    "hora": "16:00",
+    "casa": "Barreiras",
+    "fora": "Feira FC",
+    "golsCasa": 2,
+    "golsFora": 1,
+    "escudoCasa": "/escudos/barreiras.png",
+    "escudoFora": "/escudo-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "3ª rodada",
+    "estadio": "Estádio Municipal Geraldo Pereira",
+    "gols": [
+      {
+        "minute": 31,
+        "scorer": "Rogerinho"
+      }
+    ],
+    "lances": [
+      {
+        "min": 6,
+        "side": "home",
+        "type": "yellow",
+        "player": "Thiago Nunes"
+      },
+      {
+        "min": 19,
+        "side": "away",
+        "type": "yellow",
+        "player": "William"
+      },
+      {
+        "min": 40,
+        "side": "home",
+        "type": "goal",
+        "player": "Lucas Formiga"
+      },
+      {
+        "min": 40,
+        "side": "home",
+        "type": "yellow",
+        "player": "Lucas Formiga"
+      },
+      {
+        "min": 45,
+        "side": "away",
+        "type": "yellow",
+        "player": "Alex Cazumba"
+      },
+      {
+        "min": 60,
+        "side": "home",
+        "type": "sub",
+        "player": "Eberson",
+        "other": "Lucas Sales"
+      },
+      {
+        "min": 60,
+        "side": "home",
+        "type": "sub",
+        "player": "Bletson",
+        "other": "Lucas Formiga"
+      },
+      {
+        "min": 65,
+        "side": "home",
+        "type": "sub",
+        "player": "Jeferson",
+        "other": "Gilmar Ribeiro"
+      },
+      {
+        "min": 75,
+        "side": "away",
+        "type": "sub",
+        "player": "Dodô",
+        "other": "Rogerinho"
+      },
+      {
+        "min": 76,
+        "side": "home",
+        "type": "goal",
+        "player": "Lucas Alisson"
+      },
+      {
+        "min": 78,
+        "side": "away",
+        "type": "sub",
+        "player": "Brito",
+        "other": "Marcelinho"
+      },
+      {
+        "min": 80,
+        "side": "home",
+        "type": "sub",
+        "player": "Andrezinho",
+        "other": "Lucas Evangelista"
+      },
+      {
+        "min": 80,
+        "side": "home",
+        "type": "sub",
+        "player": "Jadson Sergipano",
+        "other": "Rafael Mineiro"
+      },
+      {
+        "min": 87,
+        "side": "away",
+        "type": "sub",
+        "player": "Flávio",
+        "other": "Jardel"
+      },
+      {
+        "min": 87,
+        "side": "away",
+        "type": "sub",
+        "player": "Fabrício Neguinho",
+        "other": "Thiago Galhardo"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-05-17-barreiras-fc-feira-fc/12128684",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Felipe Soares",
+        "xi": [
+          [
+            12,
+            "Jonh Wilquer"
+          ],
+          [
+            2,
+            "Lucas Evangelista"
+          ],
+          [
+            3,
+            "Lucas Sales"
+          ],
+          [
+            4,
+            "Thiago Nunes"
+          ],
+          [
+            6,
+            "Neto"
+          ],
+          [
+            10,
+            "Rafael Mineiro"
+          ],
+          [
+            5,
+            "Lucas Alisson"
+          ],
+          [
+            8,
+            "Gilmar Ribeiro"
+          ],
+          [
+            20,
+            "Tiago Moura"
+          ],
+          [
+            7,
+            "Lucas Formiga"
+          ],
+          [
+            9,
+            "Sampaio"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Endrio"
+          ],
+          [
+            23,
+            "Bruno Luiz"
+          ],
+          [
+            13,
+            "Andrezinho"
+          ],
+          [
+            14,
+            "Jadson Sergipano"
+          ],
+          [
+            16,
+            "Matheus Souza"
+          ],
+          [
+            15,
+            "Eberson"
+          ],
+          [
+            21,
+            "Júnior Teixeira"
+          ],
+          [
+            22,
+            "Jeferson"
+          ],
+          [
+            24,
+            "Bruno Brito"
+          ],
+          [
+            17,
+            "Baratinha"
+          ],
+          [
+            18,
+            "Bletson"
+          ],
+          [
+            19,
+            "Lelo"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            77,
+            "Marcelinho"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            23,
+            "Janilson"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            21,
+            "Antonio Victor"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            22,
+            "Alan Rilbertt"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Marielson Silva",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-05-10-camacari-feira-fc",
+    "id365": 4713772,
+    "data": "2026-05-10",
+    "hora": "15:00",
+    "casa": "Camaçari",
+    "fora": "Feira FC",
+    "golsCasa": 0,
+    "golsFora": 3,
+    "escudoCasa": "/escudos/camacari.png",
+    "escudoFora": "/escudo-feira.png",
+    "competicao": "Baiano Série B",
+    "fase": "2ª rodada",
+    "estadio": "Estádio Alberto Oliveira",
+    "gols": [
+      {
+        "minute": 8,
+        "scorer": "Rogerinho"
+      },
+      {
+        "minute": 47,
+        "scorer": "Fabrício Neguinho"
+      },
+      {
+        "minute": 70,
+        "scorer": "Thiago Galhardo"
+      }
+    ],
+    "lances": [
+      {
+        "min": 14,
+        "side": "away",
+        "type": "sub",
+        "player": "Jaques",
+        "other": "Eduardo"
+      },
+      {
+        "min": 39,
+        "side": "away",
+        "type": "yellow",
+        "player": "Jardel"
+      },
+      {
+        "min": 46,
+        "side": "home",
+        "type": "sub",
+        "player": "Allan Gabriel",
+        "other": "Jadson"
+      },
+      {
+        "min": 46,
+        "side": "away",
+        "type": "sub",
+        "player": "Fabrício Neguinho",
+        "other": "Jardel"
+      },
+      {
+        "min": 49,
+        "side": "home",
+        "type": "yellow",
+        "player": "Kervison"
+      },
+      {
+        "min": 57,
+        "side": "home",
+        "type": "yellow",
+        "player": "Eduardo"
+      },
+      {
+        "min": 72,
+        "side": "home",
+        "type": "sub",
+        "player": "Stanley",
+        "other": "Kervison"
+      },
+      {
+        "min": 72,
+        "side": "home",
+        "type": "sub",
+        "player": "Fabricio",
+        "other": "Eduardo"
+      },
+      {
+        "min": 72,
+        "side": "home",
+        "type": "sub",
+        "player": "Natanael",
+        "other": "Alex"
+      },
+      {
+        "min": 77,
+        "side": "away",
+        "type": "sub",
+        "player": "Guilherme Bastos",
+        "other": "Marcelinho"
+      },
+      {
+        "min": 77,
+        "side": "away",
+        "type": "sub",
+        "player": "Luciano Grafite",
+        "other": "Alex Cazumba"
+      },
+      {
+        "min": 79,
+        "side": "home",
+        "type": "sub",
+        "player": "Kauan Matheus",
+        "other": "Luciano Índio"
+      },
+      {
+        "min": 83,
+        "side": "home",
+        "type": "yellow",
+        "player": "Iago Bahia"
+      },
+      {
+        "min": 88,
+        "side": "away",
+        "type": "sub",
+        "player": "Lucaneta",
+        "other": "Thiago Galhardo"
+      },
+      {
+        "min": 90,
+        "plus": 3,
+        "side": "away",
+        "type": "yellow",
+        "player": "Jaques"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-05-10-camacari-feira-fc/12128678",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Anderson Pereira",
+        "xi": [
+          [
+            1,
+            "Aranha"
+          ],
+          [
+            10,
+            "Kervison"
+          ],
+          [
+            2,
+            "Iago Bahia"
+          ],
+          [
+            3,
+            "Nattan Serrinha"
+          ],
+          [
+            4,
+            "Vitão"
+          ],
+          [
+            6,
+            "Luciano Índio"
+          ],
+          [
+            5,
+            "Eduardo"
+          ],
+          [
+            7,
+            "Jessé Alef"
+          ],
+          [
+            8,
+            "Djalma"
+          ],
+          [
+            11,
+            "Alex"
+          ],
+          [
+            9,
+            "Jadson"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Dell"
+          ],
+          [
+            13,
+            "Stanley"
+          ],
+          [
+            20,
+            "Guilherme Bastos"
+          ],
+          [
+            14,
+            "Allan Gabriel"
+          ],
+          [
+            15,
+            "Gustavo"
+          ],
+          [
+            16,
+            "Fabricio"
+          ],
+          [
+            18,
+            "Alefe"
+          ],
+          [
+            19,
+            "Natanael"
+          ],
+          [
+            21,
+            "Kauan Matheus"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            77,
+            "Marcelinho"
+          ],
+          [
+            3,
+            "Eduardo"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            10,
+            "Lucaneta"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            18,
+            "Alvinho"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Bruno Fernandez Moreira",
+    "transmissao": "TVE Bahia, YouTube do Feira FC",
+    "estatisticas": []
+  },
+  {
+    "key": "2026-05-02-feira-fc-vitoria-da-conquista",
+    "id365": 4713774,
+    "data": "2026-05-02",
+    "hora": "19:00",
+    "casa": "Feira FC",
+    "fora": "Vitória da Conquista",
+    "golsCasa": 3,
+    "golsFora": 0,
+    "escudoCasa": "/escudo-feira.png",
+    "escudoFora": "/escudos/vitoria-da-conquista.png",
+    "competicao": "Baiano Série B",
+    "fase": "1ª rodada",
+    "estadio": "SuperBet Arena",
+    "gols": [
+      {
+        "minute": 45,
+        "plus": 1,
+        "scorer": "Thiago Galhardo"
+      },
+      {
+        "minute": 45,
+        "plus": 5,
+        "scorer": "Thiago Galhardo"
+      },
+      {
+        "minute": 90,
+        "plus": 6,
+        "scorer": "William"
+      }
+    ],
+    "lances": [
+      {
+        "min": 35,
+        "side": "away",
+        "type": "yellow",
+        "player": "Amaral"
+      },
+      {
+        "min": 36,
+        "side": "away",
+        "type": "yellow",
+        "player": "Neto Rocha"
+      },
+      {
+        "min": 37,
+        "side": "away",
+        "type": "red",
+        "player": "Neto Rocha"
+      },
+      {
+        "min": 41,
+        "side": "away",
+        "type": "sub",
+        "player": "José Guilherme",
+        "other": "Robson"
+      },
+      {
+        "min": 46,
+        "side": "home",
+        "type": "sub",
+        "player": "Dodô",
+        "other": "Marcelinho"
+      },
+      {
+        "min": 57,
+        "side": "away",
+        "type": "sub",
+        "player": "Eliseu",
+        "other": "Marcio Braga"
+      },
+      {
+        "min": 59,
+        "side": "home",
+        "type": "yellow",
+        "player": "Eduardo"
+      },
+      {
+        "min": 66,
+        "side": "home",
+        "type": "sub",
+        "player": "Flávio",
+        "other": "Eduardo"
+      },
+      {
+        "min": 67,
+        "side": "away",
+        "type": "yellow",
+        "player": "Marcos"
+      },
+      {
+        "min": 70,
+        "side": "home",
+        "type": "yellow",
+        "player": "Jardel"
+      },
+      {
+        "min": 80,
+        "side": "home",
+        "type": "sub",
+        "player": "Brito",
+        "other": "Rogerinho"
+      },
+      {
+        "min": 80,
+        "side": "home",
+        "type": "sub",
+        "player": "Fabrício Neguinho",
+        "other": "Thiago Galhardo"
+      },
+      {
+        "min": 80,
+        "side": "away",
+        "type": "sub",
+        "player": "Juliano",
+        "other": "Vitor Couto"
+      },
+      {
+        "min": 80,
+        "side": "away",
+        "type": "sub",
+        "player": "Lázaro",
+        "other": "Marcos"
+      },
+      {
+        "min": 80,
+        "side": "away",
+        "type": "sub",
+        "player": "Vinicius",
+        "other": "Guilherme Bem-te-Vi"
+      },
+      {
+        "min": 88,
+        "side": "home",
+        "type": "yellow",
+        "player": "Ferreira"
+      },
+      {
+        "min": 90,
+        "plus": 2,
+        "side": "home",
+        "type": "sub",
+        "player": "Lucaneta",
+        "other": "Bahia"
+      }
+    ],
+    "sumula": "https://www.ogol.com.br/jogo/2026-05-02-feira-fc-vitoria-da-conquista/12128672",
+    "escalacoes": {
+      "home": {
+        "formation": "",
+        "coach": "Edson Fabiano",
+        "xi": [
+          [
+            12,
+            "Sidão"
+          ],
+          [
+            77,
+            "Marcelinho"
+          ],
+          [
+            3,
+            "Eduardo"
+          ],
+          [
+            4,
+            "William"
+          ],
+          [
+            17,
+            "Alex Cazumba"
+          ],
+          [
+            30,
+            "Bahia"
+          ],
+          [
+            14,
+            "Jardel"
+          ],
+          [
+            5,
+            "Ferreira"
+          ],
+          [
+            62,
+            "Rogerinho"
+          ],
+          [
+            9,
+            "Thiago Galhardo"
+          ],
+          [
+            7,
+            "Ronan"
+          ]
+        ],
+        "bench": [
+          [
+            1,
+            "Rafael Pin"
+          ],
+          [
+            33,
+            "Marcos Vinicius"
+          ],
+          [
+            28,
+            "Johnata"
+          ],
+          [
+            98,
+            "Jaques"
+          ],
+          [
+            6,
+            "Guilherme Bastos"
+          ],
+          [
+            15,
+            "Elivelton"
+          ],
+          [
+            8,
+            "Flávio"
+          ],
+          [
+            10,
+            "Lucaneta"
+          ],
+          [
+            94,
+            "Luciano Grafite"
+          ],
+          [
+            11,
+            "Dodô"
+          ],
+          [
+            19,
+            "Brito"
+          ],
+          [
+            20,
+            "Fabrício Neguinho"
+          ]
+        ]
+      },
+      "away": {
+        "formation": "",
+        "coach": "André Borges",
+        "xi": [
+          [
+            1,
+            "Neto Rocha"
+          ],
+          [
+            14,
+            "Arthur Bahia"
+          ],
+          [
+            3,
+            "Amaral"
+          ],
+          [
+            6,
+            "Vitor Couto"
+          ],
+          [
+            2,
+            "João Vitor"
+          ],
+          [
+            5,
+            "Marcos"
+          ],
+          [
+            7,
+            "Guilherme Bem-te-Vi"
+          ],
+          [
+            10,
+            "Victor Bruno"
+          ],
+          [
+            11,
+            "Robson"
+          ],
+          [
+            8,
+            "Marcio Braga"
+          ],
+          [
+            9,
+            "João Marcos"
+          ]
+        ],
+        "bench": [
+          [
+            12,
+            "José Guilherme"
+          ],
+          [
+            13,
+            "Juliano"
+          ],
+          [
+            17,
+            "Lázaro"
+          ],
+          [
+            15,
+            "Eliseu"
+          ],
+          [
+            16,
+            "Vinicius"
+          ]
+        ]
+      }
+    },
+    "arbitro": "Eziquiel Sousa Costa",
+    "transmissao": "YouTube do Feira FC",
+    "estatisticas": []
+  }
+]
