@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scores | Central do FFC — Jogos, tabela e elenco do Feira FC</title>
+<meta name="description" content="Scores da Central do FFC: resultados, próximos jogos, tabela, elenco e gols do Feira Futebol Clube.">
+<link rel="canonical" href="https://centraldofeira.vercel.app/scores">
+<meta property="og:site_name" content="Central do FFC">
+<meta property="og:title" content="Scores | Central do FFC">
+<meta property="og:url" content="https://centraldofeira.vercel.app/scores">
+<link rel="icon" href="/assets/central-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Big+Shoulders+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  try { var t = localStorage.getItem('ffc-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="stylesheet" href="/assets/scores.css">
+</head>
+<body>
+<div class="site-shell">
+  <header class="header" id="topo">
+    <div class="wrap header-bar">
+      <a href="/site" class="logo-link" aria-label="Central do FFC, notícias">
+        <img class="logo" src="/assets/central-logo.svg" alt="Central do FFC">
+      </a>
+      <nav class="mainnav" aria-label="Principal">
+        <ul>
+          <li><a href="/site" class="mn-link">Notícias</a></li>
+          <li><a href="/scores" class="mn-link is-current" aria-current="page">Scores</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="switch" id="tema" role="switch" aria-checked="true" aria-label="Modo escuro" title="Alternar modo claro/escuro">
+          <svg class="switch-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="switch-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span class="switch-knob"></span>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-celular">
+          <span class="burger-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+    <nav id="menu-celular" class="mobnav" aria-label="Principal" aria-hidden="true">
+      <div class="wrap">
+        <a href="/site">Notícias</a>
+        <a href="/scores" class="is-current" aria-current="page">Scores</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="site-main"><div id="root"></div></div>
+
+  <footer style="border-top:1px solid var(--line);padding:22px 16px;text-align:center;font-size:13px;color:var(--faint);margin-top:40px"><a href="/termos">Termos de Serviço</a> &nbsp;·&nbsp; <a href="/privacidade">Política de Privacidade</a></footer>
+</div>
+
+<script>
+  (function () {
+    var root = document.documentElement, sw = document.getElementById('tema');
+    function sync() { sw.setAttribute('aria-checked', root.dataset.theme !== 'light'); }
+    sync();
+    sw.addEventListener('click', function () {
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem('ffc-theme', root.dataset.theme); } catch (e) {}
+      sync();
+    });
+    var b = document.getElementById('burger'), m = document.getElementById('menu-celular');
+    b.addEventListener('click', function () {
+      var open = !m.classList.contains('is-open');
+      m.classList.toggle('is-open', open);
+      b.querySelector('.burger-icon').classList.toggle('is-x', open);
+      b.setAttribute('aria-expanded', open); b.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      m.setAttribute('aria-hidden', !open);
+    });
+  })();
+</script>
+<script src="/config.js"></script>
+<script src="/assets/supabase.min.js"></script>
+<script src="/assets/scores.js"></script>
+</body>
+</html>
