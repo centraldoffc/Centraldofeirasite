@@ -1,0 +1,132 @@
+{
+  "temporada": 2026,
+  "titulo": "Baiano Série B",
+  "zonas": [
+    {
+      "key": "semi",
+      "label": "Semifinal",
+      "from": 1,
+      "to": 4
+    },
+    {
+      "key": "queda",
+      "label": "Rebaixamento",
+      "from": 9,
+      "to": 10
+    }
+  ],
+  "aoVivo": false,
+  "mataMata": [],
+  "times": [
+    {
+      "nome": "Fluminense de Feira",
+      "sigla": "FLU",
+      "escudo": "/escudos/fluminense-de-feira.png",
+      "pts": 25,
+      "v": 8,
+      "e": 1,
+      "d": 0,
+      "gp": 33,
+      "gc": 5
+    },
+    {
+      "nome": "SSA",
+      "sigla": "SSA",
+      "escudo": "/escudos/ssa.png",
+      "pts": 21,
+      "v": 7,
+      "e": 0,
+      "d": 2,
+      "gp": 19,
+      "gc": 5
+    },
+    {
+      "nome": "Barreiras",
+      "sigla": "BAR",
+      "escudo": "/escudos/barreiras.png",
+      "pts": 21,
+      "v": 7,
+      "e": 0,
+      "d": 2,
+      "gp": 20,
+      "gc": 8
+    },
+    {
+      "nome": "Feira FC",
+      "sigla": "FEI",
+      "escudo": "/escudo-feira.png",
+      "pts": 19,
+      "v": 6,
+      "e": 1,
+      "d": 2,
+      "gp": 27,
+      "gc": 4
+    },
+    {
+      "nome": "Redenção",
+      "sigla": "RED",
+      "escudo": "/escudos/redencao.png",
+      "pts": 14,
+      "v": 4,
+      "e": 2,
+      "d": 3,
+      "gp": 16,
+      "gc": 11
+    },
+    {
+      "nome": "Leônico",
+      "sigla": "LEÔ",
+      "escudo": "/escudos/leonico.png",
+      "pts": 10,
+      "v": 3,
+      "e": 1,
+      "d": 5,
+      "gp": 16,
+      "gc": 24
+    },
+    {
+      "nome": "Jacobina-BA",
+      "sigla": "JAC",
+      "escudo": "/escudos/jacobina-ba.png",
+      "pts": 7,
+      "v": 2,
+      "e": 1,
+      "d": 6,
+      "gp": 9,
+      "gc": 23
+    },
+    {
+      "nome": "Grapiúna",
+      "sigla": "GRA",
+      "escudo": "/escudos/grapiuna.png",
+      "pts": 7,
+      "v": 2,
+      "e": 1,
+      "d": 6,
+      "gp": 8,
+      "gc": 26
+    },
+    {
+      "nome": "Vitória da Conquista",
+      "sigla": "CON",
+      "escudo": "/escudos/vitoria-da-conquista.png",
+      "pts": 6,
+      "v": 1,
+      "e": 3,
+      "d": 5,
+      "gp": 9,
+      "gc": 15
+    },
+    {
+      "nome": "Camaçari",
+      "sigla": "CAM",
+      "escudo": "/escudos/camacari.png",
+      "pts": 0,
+      "v": 0,
+      "e": 0,
+      "d": 9,
+      "gp": 5,
+      "gc": 41
+    }
+  ]
+}
