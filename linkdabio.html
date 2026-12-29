@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<script>
+// Volta do login com Google: o Supabase ainda devolve a sessao para este
+// endereco antigo; entrega direto no administrar, sem mostrar esta pagina.
+(function(){var h=location.hash||'';if(h.indexOf('access_token=')>-1||h.indexOf('error=')>-1){location.replace('https://administrarcentraldoffc.vercel.app/administrar'+h);}})();
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Central do FFC | Central do Feira — Notícias do Feira FC</title>
