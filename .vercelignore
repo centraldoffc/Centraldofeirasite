@@ -1,0 +1,9 @@
+# Projeto antigo estourou o limite de 12 funcoes do plano Hobby (17) e parou
+# de publicar. Estas 6 nao sao chamadas por nenhuma pagina do site antigo;
+# fora do deploy, sobram 11 e o site volta a publicar (volta do login Google).
+api/agencia.js
+api/analise.js
+api/baianao.js
+api/filtrar-noticias.js
+api/jogos.js
+api/youtube.js
